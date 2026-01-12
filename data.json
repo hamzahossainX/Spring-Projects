@@ -1,0 +1,3804 @@
+[
+  {
+    "trip": {
+      "name": "Hatirjheel Evening Leisure & Boat Ride",
+      "from": "Dhaka (Gulshan/Badda Link Road)",
+      "duration_days": 0.5,
+      "total_budget": 450,
+      "assumptions": "Evening trip, Couple/Solo, Water Taxi & Street Food"
+    },
+    "budget_breakdown": [
+      {
+        "category": "Transport",
+        "item": "Water Taxi (Gulshan to FDC) Round Trip",
+        "cost_bdt": 60,
+        "sources": ["Local Rate"]
+      },
+      {
+        "category": "Transport",
+        "item": "Circular Bus / Rickshaw ride around the lake",
+        "cost_bdt": 40,
+        "sources": ["Estimated"]
+      },
+      {
+        "category": "Food",
+        "item": "Evening Snacks (Pizza/Burger or Street Food)",
+        "cost_bdt": 300,
+        "sources": ["Local pricing"]
+      },
+      {
+        "category": "Misc",
+        "item": "Water & Tissue",
+        "cost_bdt": 50,
+        "sources": ["Estimated"]
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "City Lights & Breeze",
+        "schedule": [
+          "05:00 PM: Reach Gulshan Gudaraghat or FDC Ghat",
+          "05:15 PM: Take a Water Taxi ride (Enjoy the sunset view)",
+          "06:00 PM: Get off at FDC/Police Plaza and walk on the bridges",
+          "06:30 PM: Sit on the benches near the amphitheater",
+          "07:30 PM: Have light dinner at a lakeside cafe or street food cart",
+          "08:30 PM: Return home"
+        ]
+      }
+    ],
+    "tips": [
+      "Avoid weekends (Friday/Saturday) to dodge heavy crowds",
+      "Water taxi queue can be long during office break (6 PM)",
+      "Best view is from the bridges at night when lights are on"
+    ]
+  }
+]
+
+
+
+
+
+
+
+
+[
+  {
+    "trip": {
+      "name": "Old Dhaka Heritage Tour (Lalbagh & Ahsan Manzil)",
+      "from": "Dhaka (Shahbagh/Gulistan)",
+      "duration_days": 0.8,
+      "total_budget": 800,
+      "assumptions": "Morning start, Rickshaw heavy, Local Biryani Lunch"
+    },
+    "budget_breakdown": [
+      {
+        "category": "Transport",
+        "item": "Rickshaw (Gulistan to Ahsan Manzil to Lalbagh)",
+        "cost_bdt": 150,
+        "sources": ["Local Rate"]
+      },
+      {
+        "category": "Tickets",
+        "item": "Entry Fees (Ahsan Manzil + Lalbagh Fort)",
+        "cost_bdt": 100,
+        "sources": ["Official Rate"]
+      },
+      {
+        "category": "Food",
+        "item": "Old Dhaka Haji/Nanna Biryani",
+        "cost_bdt": 400,
+        "sources": ["Restaurant Menu"]
+      },
+      {
+        "category": "Misc",
+        "item": "Water & Tips",
+        "cost_bdt": 150,
+        "sources": ["Estimated"]
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Mughal & Nawab History",
+        "schedule": [
+          "09:00 AM: Reach Sadarghat/Kumartuli area",
+          "09:30 AM: Explore Ahsan Manzil (Pink Palace)",
+          "11:30 AM: Rickshaw ride to Lalbagh Fort through narrow lanes",
+          "12:30 PM: Explore Lalbagh Fort and Pari Bibi's Tomb",
+          "02:00 PM: Lunch at Nazira Bazar or Chawkbazar",
+          "03:30 PM: Visit Star Mosque (Tara Masjid) if time permits",
+          "04:30 PM: Return trip"
+        ]
+      }
+    ],
+    "tips": [
+      "Lalbagh Fort is closed on Sundays and Monday mornings",
+      "Ahsan Manzil is closed on Thursdays",
+      "Wear comfortable shoes for walking"
+    ]
+  },
+  {
+    "trip": {
+      "name": "Mirpur Nature & Wildlife (Zoo & Botanical)",
+      "from": "Dhaka (Mirpur 10/Agargaon)",
+      "duration_days": 0.7,
+      "total_budget": 550,
+      "assumptions": "Family/Friends, Walking heavy, Day trip"
+    },
+    "budget_breakdown": [
+      {
+        "category": "Transport",
+        "item": "Rickshaw/Auto to Zoo Gate",
+        "cost_bdt": 100,
+        "sources": ["Local Rate"]
+      },
+      {
+        "category": "Tickets",
+        "item": "Entry Fees (National Zoo + Botanical Garden)",
+        "cost_bdt": 100,
+        "sources": ["Govt Rate"]
+      },
+      {
+        "category": "Food",
+        "item": "Lunch at local restaurant",
+        "cost_bdt": 250,
+        "sources": ["Estimated"]
+      },
+      {
+        "category": "Misc",
+        "item": "Snacks inside park & Water",
+        "cost_bdt": 100,
+        "sources": ["Estimated"]
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Into the Wild",
+        "schedule": [
+          "09:00 AM: Enter National Zoo (Mirpur)",
+          "12:00 PM: Finish Zoo tour (North & South lake areas)",
+          "12:30 PM: Lunch break outside Zoo gate",
+          "01:30 PM: Enter National Botanical Garden (Just beside Zoo)",
+          "04:00 PM: Relax by the lakes inside the garden",
+          "05:00 PM: Return home"
+        ]
+      }
+    ],
+    "tips": [
+      "Carry umbrellas and sunglasses, it gets hot",
+      "Sunday is the weekly holiday for the Zoo",
+      "Don't tease the animals"
+    ]
+  },
+  {
+    "trip": {
+      "name": "Bijoy Sarani Modern Edu-Tainment",
+      "from": "Dhaka (Farmgate/Mohakhali)",
+      "duration_days": 0.5,
+      "total_budget": 600,
+      "assumptions": "Students/Kids, AC Environment, Educational"
+    },
+    "budget_breakdown": [
+      {
+        "category": "Transport",
+        "item": "Rickshaw/Bus to Bijoy Sarani",
+        "cost_bdt": 80,
+        "sources": ["Local Rate"]
+      },
+      {
+        "category": "Tickets",
+        "item": "Novo Theatre Show + Military Museum Entry",
+        "cost_bdt": 250,
+        "sources": ["Official Rate"]
+      },
+      {
+        "category": "Food",
+        "item": "Fast Food / Snacks",
+        "cost_bdt": 200,
+        "sources": ["Food Court"]
+      },
+      {
+        "category": "Misc",
+        "item": "Souvenirs/Water",
+        "cost_bdt": 70,
+        "sources": ["Estimated"]
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Space & Defense",
+        "schedule": [
+          "03:00 PM: Watch a show at Novo Theatre (Planetarium)",
+          "04:30 PM: Walk to Bangabandhu Military Museum",
+          "05:00 PM: Explore Army, Navy & Air Force galleries",
+          "07:00 PM: Enjoy the Light & Sound show (if available)",
+          "08:00 PM: Dinner and Return"
+        ]
+      }
+    ],
+    "tips": [
+      "Check Novo Theatre show timings online before going",
+      "Wednesday is usually weekly off for Novo Theatre",
+      "Military museum requires online or early ticket purchase on weekends"
+    ]
+  },
+  {
+    "trip": {
+      "name": "Shahbagh Cultural Walk (Museum & DU)",
+      "from": "Dhaka Central",
+      "duration_days": 0.5,
+      "total_budget": 350,
+      "assumptions": "Walking tour, Street Food, Cultural vibe"
+    },
+    "budget_breakdown": [
+      {
+        "category": "Transport",
+        "item": "Bus/Rickshaw to Shahbagh",
+        "cost_bdt": 50,
+        "sources": ["Local Rate"]
+      },
+      {
+        "category": "Tickets",
+        "item": "National Museum Entry",
+        "cost_bdt": 40,
+        "sources": ["Govt Rate"]
+      },
+      {
+        "category": "Food",
+        "item": "Street Food at TSC (Fuchka/Tea)",
+        "cost_bdt": 150,
+        "sources": ["Street Pricing"]
+      },
+      {
+        "category": "Misc",
+        "item": "Book purchase or Rikshaw ride inside DU",
+        "cost_bdt": 110,
+        "sources": ["Estimated"]
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Heart of Dhaka",
+        "schedule": [
+          "03:00 PM: Visit National Museum at Shahbagh",
+          "05:00 PM: Walk to Faculty of Fine Arts (Charukola)",
+          "05:30 PM: Visit TSC and Shaheed Minar",
+          "06:30 PM: Evening snacks and Adda at TSC/Das Chottor",
+          "07:30 PM: Browse books at Nilkhet (Optional)",
+          "08:00 PM: Return"
+        ]
+      }
+    ],
+    "tips": [
+      "National Museum is closed on Thursdays",
+      "Great place for photography and cultural vibes",
+      "Try the varying types of tea at TSC"
+    ]
+  },
+  {
+    "trip": {
+      "name": "Purbachal 300 Feet Long Drive & Dinner",
+      "from": "Dhaka (Bashundhara/Kuril)",
+      "duration_days": 0.4,
+      "total_budget": 1200,
+      "assumptions": "Evening/Night, Private Car or CNG, Group/Couple"
+    },
+    "budget_breakdown": [
+      {
+        "category": "Transport",
+        "item": "CNG/Uber Round Trip",
+        "cost_bdt": 600,
+        "sources": ["App/Negotiated"]
+      },
+      {
+        "category": "Food",
+        "item": "Dinner (Grill/Indian/Sweets)",
+        "cost_bdt": 500,
+        "sources": ["Restaurant Menu"]
+      },
+      {
+        "category": "Misc",
+        "item": "Tea & Parking",
+        "cost_bdt": 100,
+        "sources": ["Estimated"]
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Highway Breeze",
+        "schedule": [
+          "05:00 PM: Start journey from Kuril Flyover",
+          "05:45 PM: Reach Purbachal/Diabari area",
+          "06:00 PM: Enjoy the sunset and open breeze",
+          "07:00 PM: Have tea and snacks at a roadside cafe",
+          "08:30 PM: Dinner at a heavy food restaurant (Project Hilsa/Sweets)",
+          "10:00 PM: Return Drive"
+        ]
+      }
+    ],
+    "tips": [
+      "Traffic can be heavy on Friday evenings",
+      "Best enjoyed with a personal vehicle or hired CNG",
+      "Winter evenings are chilly, bring a jacket"
+    ]
+  }
+]
+
+
+
+
+
+
+
+[
+  {
+    "trip": {
+      "name": "Dhanmondi Lake & Vibes",
+      "from": "Dhaka (City Center)",
+      "duration_days": 0.3,
+      "total_budget": 400,
+      "assumptions": "Evening, Friends/Couple, Street Food heavy"
+    },
+    "budget_breakdown": [
+      {
+        "category": "Transport",
+        "item": "Rickshaw within Dhanmondi",
+        "cost_bdt": 80,
+        "sources": ["Local Rate"]
+      },
+      {
+        "category": "Entertainment",
+        "item": "Boat Ride in the Lake",
+        "cost_bdt": 50,
+        "sources": ["Ticket Counter"]
+      },
+      {
+        "category": "Food",
+        "item": "Kebab/Fuchka at Rabindra Sarobar",
+        "cost_bdt": 200,
+        "sources": ["Street Pricing"]
+      },
+      {
+        "category": "Misc",
+        "item": "Tea & Water",
+        "cost_bdt": 70,
+        "sources": ["Estimated"]
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Lakeside Relaxation",
+        "schedule": [
+          "04:30 PM: Reach Rabindra Sarobar or Dinghy Boat Ghat",
+          "05:00 PM: Take a 20-min boat ride",
+          "05:30 PM: Walk across the bridges towards Road 8 or 32",
+          "06:30 PM: Enjoy live music or open adda at Rabindra Sarobar",
+          "07:30 PM: Eat Chotpoti/Fuchka or Kebabs nearby",
+          "08:30 PM: Return home"
+        ]
+      }
+    ],
+    "tips": [
+      "Rabindra Sarobar gets very crowded on Friday evenings",
+      "Best time for boating is just before sunset",
+      "Keep an eye on personal belongings in crowds"
+    ]
+  },
+  {
+    "trip": {
+      "name": "Dhaka University Heritage & Spirit",
+      "from": "Dhaka (Shahbagh/Chankharpul)",
+      "duration_days": 0.4,
+      "total_budget": 300,
+      "assumptions": "Walking, Photography, Historical Interest"
+    },
+    "budget_breakdown": [
+      {
+        "category": "Transport",
+        "item": "Rickshaw (Curzon to Shaheed Minar to Dhakeshwari)",
+        "cost_bdt": 120,
+        "sources": ["Local Rate"]
+      },
+      {
+        "category": "Food",
+        "item": "Snacks/Light Lunch",
+        "cost_bdt": 150,
+        "sources": ["University Canteen/Street"]
+      },
+      {
+        "category": "Misc",
+        "item": "Donation/Shoe keeping (Temple)",
+        "cost_bdt": 30,
+        "sources": ["Estimated"]
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Red Bricks & History",
+        "schedule": [
+          "10:00 AM: Visit Curzon Hall (Best for architecture photography)",
+          "11:00 AM: Walk to Shaheed Minar (Language Martyr's Monument)",
+          "12:00 PM: Take a rickshaw to Dhakeshwari National Temple",
+          "01:00 PM: Explore the temple grounds",
+          "02:00 PM: End trip"
+        ]
+      }
+    ],
+    "tips": [
+      "Respect the silence at Shaheed Minar",
+      "Curzon Hall is an active academic building, avoid entering classrooms",
+      "Dhakeshwari Temple is open to all, dress modestly"
+    ]
+  },
+  {
+    "trip": {
+      "name": "Uttara Diabari & Metro Experience",
+      "from": "Dhaka (Via Metro Rail)",
+      "duration_days": 0.4,
+      "total_budget": 500,
+      "assumptions": "Using Metro Rail, Afternoon trip, Photogenic"
+    },
+    "budget_breakdown": [
+      {
+        "category": "Transport",
+        "item": "Metro Rail (Motijheel/Agargaon to Uttara North)",
+        "cost_bdt": 100,
+        "sources": ["DMTCL Rate"]
+      },
+      {
+        "category": "Transport",
+        "item": "Auto/Rickshaw at Diabari",
+        "cost_bdt": 100,
+        "sources": ["Local Rate"]
+      },
+      {
+        "category": "Food",
+        "item": "Snacks at Diabari Bottola",
+        "cost_bdt": 200,
+        "sources": ["Street Pricing"]
+      },
+      {
+        "category": "Misc",
+        "item": "Water",
+        "cost_bdt": 100,
+        "sources": ["Estimated"]
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Metro Speed & Kashful",
+        "schedule": [
+          "04:00 PM: Board Metro Rail towards Uttara North",
+          "04:40 PM: Get off at Uttara North Station",
+          "05:00 PM: Take an auto to Diabari 'Kashbon' or Lake area",
+          "05:30 PM: Watch the sunset and plane landings",
+          "06:30 PM: Evening snacks at the food court areas",
+          "07:30 PM: Return via Metro"
+        ]
+      }
+    ],
+    "tips": [
+      "Get a Metro Pass to avoid long queues at ticket counters",
+      "Kashful (Catkin flowers) are only visible in Autumn (Sept-Oct)",
+      "Great place for open-air relaxation"
+    ]
+  },
+  {
+    "trip": {
+      "name": "Shopping Frenzy (New Market & Gausia)",
+      "from": "Dhaka",
+      "duration_days": 0.5,
+      "total_budget": 2000,
+      "assumptions": "Shopping budget separate, High Crowd, Bargaining skilled"
+    },
+    "budget_breakdown": [
+      {
+        "category": "Transport",
+        "item": "Bus/Rickshaw to New Market",
+        "cost_bdt": 100,
+        "sources": ["Local Rate"]
+      },
+      {
+        "category": "Food",
+        "item": "Lunch (Fast Food inside New Market)",
+        "cost_bdt": 300,
+        "sources": ["Restaurant Menu"]
+      },
+      {
+        "category": "Shopping",
+        "item": "Estimated Shopping Budget (Clothes/Shoes)",
+        "cost_bdt": 1500,
+        "sources": ["User Discretion"]
+      },
+      {
+        "category": "Misc",
+        "item": "Water & Porter tips",
+        "cost_bdt": 100,
+        "sources": ["Estimated"]
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Bargain Hunt",
+        "schedule": [
+          "11:00 AM: Start at Gausia Market (Fabrics/Jewelry)",
+          "01:00 PM: Cross over bridge to New Market",
+          "02:00 PM: Lunch at a fast food shop inside New Market",
+          "03:00 PM: Explore New Market book shops or shoe lanes",
+          "04:30 PM: Visit Nilkhet for old books (optional)",
+          "05:30 PM: Return before evening rush hour"
+        ]
+      }
+    ],
+    "tips": [
+      "Avoid Tuesdays (Weekly Holiday)",
+      "Bargain hard (start at 50% of asking price)",
+      "Keep cash, digital payment is rare in stalls"
+    ]
+  },
+  {
+    "trip": {
+      "name": "Modern Mall & Movie (Bashundhara City)",
+      "from": "Dhaka",
+      "duration_days": 0.5,
+      "total_budget": 1500,
+      "assumptions": "AC Comfort, Movie plan, Window Shopping"
+    },
+    "budget_breakdown": [
+      {
+        "category": "Transport",
+        "item": "Rickshaw/CNG to Panthapath",
+        "cost_bdt": 150,
+        "sources": ["Local Rate"]
+      },
+      {
+        "category": "Entertainment",
+        "item": "Star Cineplex Movie Ticket",
+        "cost_bdt": 500,
+        "sources": ["Cineplex Website"]
+      },
+      {
+        "category": "Food",
+        "item": "Food Court Lunch/Dinner",
+        "cost_bdt": 600,
+        "sources": ["Food Court Rate"]
+      },
+      {
+        "category": "Misc",
+        "item": "Popcorn/Drinks",
+        "cost_bdt": 250,
+        "sources": ["Concession Stand"]
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Blockbuster Day",
+        "schedule": [
+          "01:00 PM: Reach Bashundhara City Shopping Mall",
+          "01:30 PM: Lunch at Level 8 Food Court",
+          "03:00 PM: Watch a movie at Star Cineplex (Level 8)",
+          "05:30 PM: Window shopping / Mobile market tour (Level 1-6)",
+          "07:00 PM: Theme Park (Toggi Fun World) if interested",
+          "08:00 PM: Return"
+        ]
+      }
+    ],
+    "tips": [
+      "Book movie tickets online in advance for weekends",
+      "Tuesdays are weekly holidays for the mall shops (Cineplex usually open)",
+      "Elevators can be very slow on holidays"
+    ]
+  }
+]
+
+
+
+
+
+
+
+
+[
+  {
+    "trip": {
+      "name": "Cox's Bazar Ultimate Beach Holiday",
+      "from": "Dhaka (Sayedabad/Arambagh)",
+      "duration_days": 2.5,
+      "total_budget": 6500,
+      "assumptions": "Non-AC Bus, Shared Budget Hotel (2 Nights), Local Transport"
+    },
+    "budget_breakdown": [
+      {
+        "category": "Transport",
+        "item": "Dhaka-Cox's Bazar Round Trip Bus (Non-AC)",
+        "cost_bdt": 2000,
+        "sources": ["Bus Counter"]
+      },
+      {
+        "category": "Accommodation",
+        "item": "Budget Hotel (2 Nights share basis)",
+        "cost_bdt": 2000,
+        "sources": ["Hotel Booking"]
+      },
+      {
+        "category": "Food",
+        "item": "Meals (Seafood & Bhorta packages) for 3 days",
+        "cost_bdt": 1500,
+        "sources": ["Poushee/Jhaubon/Local"]
+      },
+      {
+        "category": "Sightseeing",
+        "item": "Himchari & Inani Open Jeep/Auto Reserve (Shared)",
+        "cost_bdt": 500,
+        "sources": ["Local Negotiation"]
+      },
+      {
+        "category": "Misc",
+        "item": "Umbrella rent/Beach photography",
+        "cost_bdt": 500,
+        "sources": ["Estimated"]
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Waves & Sunset",
+        "schedule": [
+          "08:00 AM: Reach Cox's Bazar and Check-in to hotel",
+          "10:00 AM: Breakfast and head to Sugandha/Laboni Beach",
+          "01:00 PM: Lunch with Shutki Bhorta and Sea Fish",
+          "04:00 PM: Enjoy sunset at Laboni Point",
+          "07:00 PM: Visit Burmese Market for shopping",
+          "09:00 PM: Dinner and Night Beach walk"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Marine Drive Adventure",
+        "schedule": [
+          "09:00 AM: Rent a CNG/Jeep for Marine Drive",
+          "10:30 AM: Visit Himchari Hill & Waterfall",
+          "12:00 PM: Reach Inani Beach (Coral stones visible at low tide)",
+          "02:00 PM: Lunch at Patuartek",
+          "04:30 PM: Return to town enjoying the drive",
+          "08:00 PM: Relax at Radiant Fish World (Optional)"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Farewell Sea",
+        "schedule": [
+          "08:00 AM: Morning swim at the beach",
+          "11:00 AM: Check-out and last minute shopping",
+          "01:00 PM: Lunch",
+          "02:00 PM: Board bus for Dhaka"
+        ]
+      }
+    ],
+    "tips": [
+      "Book bus tickets in advance during holidays",
+      "Check high tide/low tide times for Inani beach",
+      "Bargain hard at Burmese Market"
+    ]
+  },
+  {
+    "trip": {
+      "name": "Saint Martin's Coral Island Escape",
+      "from": "Dhaka (Via Teknaf)",
+      "duration_days": 2.0,
+      "total_budget": 8000,
+      "assumptions": "Includes Ship Fare, 1 Night Island Stay, Food is expensive on island"
+    },
+    "budget_breakdown": [
+      {
+        "category": "Transport",
+        "item": "Dhaka-Teknaf Bus (Round Trip)",
+        "cost_bdt": 2200,
+        "sources": ["Bus Counter"]
+      },
+      {
+        "category": "Transport",
+        "item": "Ship Ticket (Teknaf-St. Martin Round Trip)",
+        "cost_bdt": 1500,
+        "sources": ["Keari/Atlantic"]
+      },
+      {
+        "category": "Accommodation",
+        "item": "Resort/Cottage (1 Night)",
+        "cost_bdt": 2500,
+        "sources": ["Resort Rate"]
+      },
+      {
+        "category": "Food",
+        "item": "Meals (BBQ Dinner included)",
+        "cost_bdt": 1500,
+        "sources": ["Island Pricing"]
+      },
+      {
+        "category": "Sightseeing",
+        "item": "Trawler to Chera Dwip",
+        "cost_bdt": 300,
+        "sources": ["Local Boat"]
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Island Arrival & Blue Water",
+        "schedule": [
+          "09:30 AM: Board ship from Teknaf Ghat",
+          "12:30 PM: Reach Saint Martin's Island",
+          "01:30 PM: Check-in and Lunch",
+          "04:00 PM: Visit West Beach (Humayun Ahmed's cottage point)",
+          "08:00 PM: Enjoy BBQ Fish Dinner by the beach"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Chera Dwip & Return",
+        "schedule": [
+          "07:00 AM: Take a trawler/boat to Chera Dwip",
+          "09:00 AM: Explore the corals and blue lagoon",
+          "11:00 AM: Return to main island",
+          "01:00 PM: Lunch and rush to Ship Ghat",
+          "03:00 PM: Ship departs for Teknaf"
+        ]
+      }
+    ],
+    "tips": [
+      "Ships start strictly on time (9:30 AM), don't be late",
+      "Electricity is limited on the island (mostly generator based)",
+      "Do not step on live corals or bring them back"
+    ]
+  },
+  {
+    "trip": {
+      "name": "Kuakata: Sunrise & Sunset Spot",
+      "from": "Dhaka (Sayedabad/Gabtoli)",
+      "duration_days": 2.5,
+      "total_budget": 6000,
+      "assumptions": "Direct Bus via Padma Bridge, Motorbike sightseeing"
+    },
+    "budget_breakdown": [
+      {
+        "category": "Transport",
+        "item": "Dhaka-Kuakata Bus (Round Trip)",
+        "cost_bdt": 1800,
+        "sources": ["Bus Counter"]
+      },
+      {
+        "category": "Accommodation",
+        "item": "Hotel (2 Nights)",
+        "cost_bdt": 2000,
+        "sources": ["Hotel Booking"]
+      },
+      {
+        "category": "Sightseeing",
+        "item": "Motorbike hire for full day tour",
+        "cost_bdt": 800,
+        "sources": ["Bike Association Rate"]
+      },
+      {
+        "category": "Food",
+        "item": "Meals (Fresh Sea Fish)",
+        "cost_bdt": 1400,
+        "sources": ["Local Restaurants"]
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Sunset Beach",
+        "schedule": [
+          "07:00 AM: Reach Kuakata",
+          "10:00 AM: Relax at the main beach",
+          "04:00 PM: Visit Lebur Bon (Lemon Forest) for sunset",
+          "07:00 PM: Fish Fry market near the beach"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Sunrise & Jungle",
+        "schedule": [
+          "05:00 AM: Bike ride to Gangamati Point for Sunrise",
+          "07:00 AM: Visit Lal Kakra Chor (Red Crab Beach)",
+          "10:00 AM: Visit Misripara Buddhist Temple (Giant Buddha Statue)",
+          "04:00 PM: Visit Shutki Polli (Dry Fish village)",
+          "05:30 PM: Watch sunset from West Beach"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Return Journey",
+        "schedule": [
+          "08:00 AM: Breakfast and beach walk",
+          "10:00 AM: Board bus for Dhaka"
+        ]
+      }
+    ],
+    "tips": [
+      "Motorbikes are the best way to see all spots in Kuakata",
+      "Winter is the best time for calm sea and clear sunrise",
+      "Try the fresh crabs and tuna fry at the beach stalls"
+    ]
+  }
+]
+
+
+
+
+
+
+[
+  {
+    "trip": {
+      "name": "Clouds & Caves: Sajek Valley + Khagrachari",
+      "from": "Dhaka (Sayedabad/Kalabagan)",
+      "duration_days": 2.5,
+      "total_budget": 6500,
+      "assumptions": "Group of 4-6 (Shared Chander Gari), Standard Resort, Non-AC Bus"
+    },
+    "budget_breakdown": [
+      {
+        "category": "Transport",
+        "item": "Dhaka-Khagrachari Bus (Round Trip)",
+        "cost_bdt": 1800,
+        "sources": ["Bus Counter"]
+      },
+      {
+        "category": "Transport",
+        "item": "Chander Gari (Jeep) Reserve (Shared cost)",
+        "cost_bdt": 2000,
+        "sources": ["Jeep Association"]
+      },
+      {
+        "category": "Accommodation",
+        "item": "Cottage in Sajek (1 Night)",
+        "cost_bdt": 1500,
+        "sources": ["Resort Booking"]
+      },
+      {
+        "category": "Food",
+        "item": "Hill Tracts Traditional Food (Bamboo Chicken)",
+        "cost_bdt": 1200,
+        "sources": ["Local Restaurants"]
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Journey to the Clouds",
+        "schedule": [
+          "07:00 AM: Reach Khagrachari & Breakfast",
+          "08:00 AM: Start journey to Sajek by Chander Gari (Army Escort)",
+          "01:00 PM: Reach Sajek, Check-in & Lunch",
+          "04:00 PM: Visit Konglak Para (Highest peak of Sajek)",
+          "08:00 PM: BBQ Dinner & Stargazing"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Caves & Waterfalls",
+        "schedule": [
+          "05:00 AM: Watch sunrise at Helipad",
+          "09:00 AM: Leave Sajek for Khagrachari",
+          "11:00 AM: Stop at Hajachora Waterfall",
+          "01:00 PM: Lunch at Khagrachari town (System Restaurant)",
+          "02:30 PM: Explore Alutila Cave & Risang Waterfall",
+          "09:00 PM: Board bus for Dhaka"
+        ]
+      }
+    ],
+    "tips": [
+      "Army escort times are strict (10 AM & 3 PM), don't miss them",
+      "Water is scarce in Sajek, use carefully",
+      "Robi/Airtel network works best there"
+    ]
+  },
+  {
+    "trip": {
+      "name": "Green Escape: Srimangal + Sylhet",
+      "from": "Dhaka (Kamalapur/Airport Stn)",
+      "duration_days": 2.5,
+      "total_budget": 7500,
+      "assumptions": "Train Journey, Comfortable Hotel, Private CNG/Auto local transport"
+    },
+    "budget_breakdown": [
+      {
+        "category": "Transport",
+        "item": "Train Ticket (Dhaka-Srimangal-Sylhet-Dhaka)",
+        "cost_bdt": 1200,
+        "sources": ["Railway Website"]
+      },
+      {
+        "category": "Accommodation",
+        "item": "Hotel/Resort (2 Nights - 1 Srimangal, 1 Sylhet)",
+        "cost_bdt": 3000,
+        "sources": ["Booking"]
+      },
+      {
+        "category": "Sightseeing",
+        "item": "CNG/Boat Reserve (Lawachara, Ratargul, Jaflong)",
+        "cost_bdt": 1800,
+        "sources": ["Local Rate"]
+      },
+      {
+        "category": "Food",
+        "item": "Seven Layer Tea & Panshi Meals",
+        "cost_bdt": 1500,
+        "sources": ["Panshi/Paanch Bhai"]
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Tea Capital Srimangal",
+        "schedule": [
+          "06:30 AM: Train to Srimangal (Parabat Express)",
+          "11:00 AM: Reach Srimangal & Check-in",
+          "01:00 PM: Lunch & Visit Lawachara Rain Forest",
+          "04:00 PM: Madhabpur Lake & Tea Gardens",
+          "06:00 PM: Taste Seven Layer Tea at Nilkantha"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Sylhet Swamp & Stones",
+        "schedule": [
+          "08:00 AM: Bus/Train to Sylhet City",
+          "11:00 AM: Boat ride at Ratargul Swamp Forest",
+          "02:00 PM: Lunch at Sylhet City (Panshi/Voja)",
+          "03:30 PM: Visit Jaflong / Sada Pathor (depending on season)",
+          "08:00 PM: Visit Shahjalal Mazar (Optional)"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Return",
+        "schedule": [
+          "10:00 AM: Breakfast & Shopping (Monipuri Sharee)",
+          "03:00 PM: Train back to Dhaka"
+        ]
+      }
+    ],
+    "tips": [
+      "Book train tickets 10 days in advance online",
+      "Beware of leeches in Lawachara forest during rainy season",
+      "Ratargul is best visited during monsoon (July-Sept)"
+    ]
+  },
+  {
+    "trip": {
+      "name": "North Bengal History: Bogra + Naogaon",
+      "from": "Dhaka (Kalyanpur/Gabtoli)",
+      "duration_days": 1.5,
+      "total_budget": 4000,
+      "assumptions": "Budget Backpacking, Historical interest, Local Food"
+    },
+    "budget_breakdown": [
+      {
+        "category": "Transport",
+        "item": "Dhaka-Bogra Bus (Round Trip)",
+        "cost_bdt": 1200,
+        "sources": ["Bus Counter"]
+      },
+      {
+        "category": "Transport",
+        "item": "Local Bus/Auto (Bogra to Paharpur)",
+        "cost_bdt": 500,
+        "sources": ["Local Rate"]
+      },
+      {
+        "category": "Accommodation",
+        "item": "Budget Hotel in Bogra (1 Night)",
+        "cost_bdt": 1000,
+        "sources": ["Hotel Booking"]
+      },
+      {
+        "category": "Food",
+        "item": "Bogra Doi & Meals",
+        "cost_bdt": 1000,
+        "sources": ["Akboria/Local"]
+      },
+      {
+        "category": "Tickets",
+        "item": "Museum Entry Fees",
+        "cost_bdt": 100,
+        "sources": ["Govt Rate"]
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Ancient Citadels",
+        "schedule": [
+          "07:00 AM: Start from Dhaka",
+          "12:00 PM: Reach Bogra & Lunch at Akboria",
+          "02:00 PM: Visit Mahasthangarh (Oldest city Pundranagar)",
+          "04:00 PM: Visit Behula's Basor Ghor",
+          "07:00 PM: Taste the famous Bogra Curd (Doi)"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Buddhist Heritage",
+        "schedule": [
+          "08:00 AM: Bus to Paharpur (Naogaon)",
+          "10:30 AM: Explore Somapura Mahavihara (UNESCO Site)",
+          "01:00 PM: Lunch nearby",
+          "03:00 PM: Return to Bogra and take bus to Dhaka"
+        ]
+      }
+    ],
+    "tips": [
+      "Somapura Mahavihara museum closes early (5 PM)",
+      "Try 'Kotkoti' sweet in Mahasthangarh",
+      "Public transport is frequent but can be crowded"
+    ]
+  }
+]
+
+
+[
+  {
+    "trip_id": "tour_bd_bx_001",
+    "title": "3-Day Hill & Sea Rush (Bandarban + Cox's Bazar)",
+    "destination_type": "Multi-City (Hill & Beach)",
+    "duration": "3 Days, 2 Nights",
+    "estimated_budget_bdt": 8500,
+    "difficulty_level": "High (Fast-paced)",
+    "best_for": [
+      "Young Travelers",
+      "Friends Group",
+      "Adventure Seekers"
+    ],
+    "overview": "A high-octane trip covering the misty hills of Bandarban and the roaring sea of Cox's Bazar in just 72 hours. Perfect for those who want to maximize their weekend.",
+    "logistics": {
+      "transport_mode": "Night Coach & Local Bus",
+      "start_location": "Dhaka",
+      "end_location": "Dhaka",
+      "accommodation_type": "Budget Hotels (Non-AC)"
+    },
+    "budget_breakdown": [
+      {
+        "category": "Transport (Inter-city)",
+        "item": "Dhaka-Bandarban & Cox's-Dhaka (Non-AC Bus)",
+        "cost_bdt": 2000,
+        "notes": "Hanif/Shyamoli/Saintmartin Paribahan"
+      },
+      {
+        "category": "Transport (Local)",
+        "item": "Bandarban to Cox's Bazar Bus",
+        "cost_bdt": 300,
+        "notes": "Purbi or Marsa Bus Service"
+      },
+      {
+        "category": "Accommodation",
+        "item": "1 Night Bandarban + 1 Night Cox's Bazar",
+        "cost_bdt": 3000,
+        "notes": "Twin share basis in budget hotels"
+      },
+      {
+        "category": "Sightseeing",
+        "item": "Chander Gari (Shared) & Auto fares",
+        "cost_bdt": 1200,
+        "notes": "Cost calculated for a group of 4-5 people"
+      },
+      {
+        "category": "Food",
+        "item": "Breakfast, Lunch, Dinner for 3 days",
+        "cost_bdt": 2000,
+        "notes": "Standard local meals"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "theme": "Bandarban Clouds",
+        "activities": [
+          {
+            "time": "07:00 AM",
+            "title": "Arrival in Bandarban",
+            "description": "Reach Bandarban town, check into the hotel, and freshen up. Have a light breakfast."
+          },
+          {
+            "time": "09:00 AM",
+            "title": "Nilgiri & Chimbuk Hill",
+            "description": "Hire a 'Chander Gari' (Jeep) to visit Nilgiri for cloud views and stop at Chimbuk Hill on the way back."
+          },
+          {
+            "time": "02:00 PM",
+            "title": "Lunch & Golden Temple",
+            "description": "Have lunch at a local restaurant. Visit the Buddha Dhatu Jadi (Golden Temple) in Balaghata."
+          },
+          {
+            "time": "05:00 PM",
+            "title": "Sunset at Nilachal",
+            "description": "Enjoy a mesmerizing sunset and the view of Bandarban town from Nilachal."
+          },
+          {
+            "time": "08:00 PM",
+            "title": "Night Stay",
+            "description": "Explore the local market, have dinner, and rest for the next day's journey."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "theme": "Hills to Sea",
+        "activities": [
+          {
+            "time": "07:00 AM",
+            "title": "Journey to Cox's Bazar",
+            "description": "Take the Purbi or Marsa bus from Bandarban bus stand. Enjoy the 3-4 hour scenic hill track journey."
+          },
+          {
+            "time": "11:00 AM",
+            "title": "Check-in at Cox's Bazar",
+            "description": "Reach Cox's Bazar and check into a hotel near Kalatoli or Laboni point."
+          },
+          {
+            "time": "12:30 PM",
+            "title": "Beach Time",
+            "description": "Bath and swim at Sugandha Beach."
+          },
+          {
+            "time": "04:00 PM",
+            "title": "Himchari & Marine Drive",
+            "description": "Take an Auto/CNG ride along the Marine Drive road to visit Himchari hills and waterfall."
+          },
+          {
+            "time": "08:00 PM",
+            "title": "Seafood Dinner",
+            "description": "Enjoy fresh seafood (Coral, Rupchanda) at a beachside restaurant."
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "theme": "Morning Beach & Return",
+        "activities": [
+          {
+            "time": "06:00 AM",
+            "title": "Sunrise",
+            "description": "Witness the sunrise on the quiet beach before the crowd arrives."
+          },
+          {
+            "time": "10:00 AM",
+            "title": "Shopping",
+            "description": "Buy souvenirs, pickles, and dry fish from the Burmese Market."
+          },
+          {
+            "time": "01:00 PM",
+            "title": "Lunch & Checkout",
+            "description": "Have lunch and check out from the hotel."
+          },
+          {
+            "time": "02:00 PM",
+            "title": "Return to Dhaka",
+            "description": "Board the bus back to Dhaka with memories of hills and sea."
+          }
+        ]
+      }
+    ],
+    "tips": [
+      "Pack extremely light (backpack only) as there is frequent movement between cities.",
+      "Pre-book the Bandarban to Cox's Bazar bus ticket upon arrival in Bandarban to secure seats.",
+      "A group size of 4-5 is recommended to optimize Chander Gari rental costs."
+    ]
+  }
+] 
+
+
+
+
+[
+  {
+    "trip_id": "tour_bd_triangle_007",
+    "title": "7-Day Ultimate Triangle (Hills, Beach & Island)",
+    "destination_type": "Grand Circuit (Bandarban - Cox's Bazar - St. Martin)",
+    "duration": "7 Days, 6 Nights",
+    "estimated_budget_bdt": 18000,
+    "difficulty_level": "Moderate",
+    "best_time_to_visit": "November to March (Winter Season)",
+    "tags": [
+      "Adventure",
+      "Nature",
+      "Beach",
+      "Hill Tracking",
+      "Relaxation"
+    ],
+    "overview": "The ultimate Bangladeshi getaway covering the three gems: the misty green hills of Bandarban, the world's longest sandy beach in Cox's Bazar, and the coral paradise of St. Martin's Island. A complete package of adventure and relaxation.",
+    "logistics": {
+      "transport_mode": "AC Bus (Dhaka-Rtn), Local Bus, Tourist Ship",
+      "start_location": "Dhaka",
+      "end_location": "Dhaka",
+      "accommodation_type": "Standard Hotels (3-Star equivalent)",
+      "required_documents": "NID Copy (Required for St. Martin Travel Permit)"
+    },
+    "budget_breakdown": [
+      {
+        "category": "Transport (Long Haul)",
+        "item": "Dhaka-Bandarban & Cox's-Dhaka (AC Bus)",
+        "cost_bdt": 3200,
+        "notes": "Saintmartin Hyundai / Desh Travels / Hanif AC"
+      },
+      {
+        "category": "Transport (Inter-district)",
+        "item": "Bandarban-Cox's (Bus) & Cox's-Teknaf-Cox's (Bus/Jeep)",
+        "cost_bdt": 800,
+        "notes": "Purbi/Marsa bus & Shared Jeep for Teknaf"
+      },
+      {
+        "category": "Transport (Water)",
+        "item": "Teknaf - St. Martin - Teknaf (Ship Ticket)",
+        "cost_bdt": 1500,
+        "notes": "Keari Sindbad / Atlantic (Open Deck/Chair)"
+      },
+      {
+        "category": "Accommodation",
+        "item": "2N Bandarban, 2N Cox's, 1N St. Martin, 1N Cox's (Return)",
+        "cost_bdt": 6000,
+        "notes": "Avg 1000 BDT/night/person (Twin Share)"
+      },
+      {
+        "category": "Food",
+        "item": "Breakfast, Lunch, Dinner for 7 days",
+        "cost_bdt": 4500,
+        "notes": "Avg 650-700 BDT per day"
+      },
+      {
+        "category": "Sightseeing",
+        "item": "Chander Gari (Nilgiri), Auto fares, Entry Fees, Van (Chera Dwip)",
+        "cost_bdt": 2000,
+        "notes": "Shared basis for Chander Gari"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "theme": "Bandarban Arrival & Sunset",
+        "activities": [
+          {
+            "time": "07:00 AM",
+            "title": "Arrival",
+            "description": "Reach Bandarban town via Night Coach. Check-in to hotel and rest."
+          },
+          {
+            "time": "01:00 PM",
+            "title": "Lunch",
+            "description": "Traditional Pahari lunch at a local restaurant."
+          },
+          {
+            "time": "04:00 PM",
+            "title": "Nilachal Sunset",
+            "description": "Take a CNG/Auto to Nilachal (Tiger Hill) to watch the sunset over the hills."
+          },
+          {
+            "time": "08:00 PM",
+            "title": "Night at Town",
+            "description": "Dinner and overnight stay at Bandarban Sadar."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "theme": "Peaks & Clouds",
+        "activities": [
+          {
+            "time": "08:00 AM",
+            "title": "Chander Gari Adventure",
+            "description": "Reserve a 'Chander Gari' (4x4 Jeep) for the day trip."
+          },
+          {
+            "time": "10:00 AM",
+            "title": "Nilgiri & Chimbuk",
+            "description": "Visit Nilgiri Resort (highest accessible peak) and stop at Chimbuk Hill on the way back."
+          },
+          {
+            "time": "01:00 PM",
+            "title": "Shoilo Propat Waterfall",
+            "description": "Stop at Shoilo Propat waterfall. Buy local handloom products from roadside stalls."
+          },
+          {
+            "time": "04:00 PM",
+            "title": "Golden Temple",
+            "description": "Visit the Buddha Dhatu Jadi (Golden Temple) in Balaghata."
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "theme": "Move to Cox's Bazar",
+        "activities": [
+          {
+            "time": "07:30 AM",
+            "title": "Bus Journey",
+            "description": "Board the Purbi/Marsa bus to Cox's Bazar (approx. 3-4 hours scenic ride)."
+          },
+          {
+            "time": "12:00 PM",
+            "title": "Check-in",
+            "description": "Check into hotel near Sugandha/Laboni beach."
+          },
+          {
+            "time": "04:00 PM",
+            "title": "Beach Time",
+            "description": "Relax at the beach, enjoy the sunset, and visit the Beach Market."
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "theme": "Marine Drive Experience",
+        "activities": [
+          {
+            "time": "09:00 AM",
+            "title": "Marine Drive Trip",
+            "description": "Hire an Auto/CNG for a trip along the Marine Drive road."
+          },
+          {
+            "time": "11:00 AM",
+            "title": "Inani & Himchari",
+            "description": "Visit the stone beach at Inani and the Himchari National Park/Waterfall."
+          },
+          {
+            "time": "04:00 PM",
+            "title": "Parasailing (Optional)",
+            "description": "Optional activity at Darianagar (approx cost 1500-2000 BDT separate)."
+          },
+          {
+            "time": "08:00 PM",
+            "title": "Seafood Dinner",
+            "description": "Feast on fresh grilled fish (Coral/Tuna) at a beachside restaurant."
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "theme": "Voyage to Saint Martin",
+        "activities": [
+          {
+            "time": "06:00 AM",
+            "title": "Transfer to Teknaf",
+            "description": "Take a bus/Jeep from Cox's Bazar to Teknaf Dampara Ship Ghat (2 hours)."
+          },
+          {
+            "time": "09:30 AM",
+            "title": "Ship Journey",
+            "description": "Board the ship (Keari/Atlantic) for a 2.5-hour cruise along the Naaf River and Bay of Bengal."
+          },
+          {
+            "time": "01:00 PM",
+            "title": "Island Check-in",
+            "description": "Arrive at St. Martin's Island, check into the resort."
+          },
+          {
+            "time": "08:00 PM",
+            "title": "Beach BBQ",
+            "description": "Enjoy a special Barbecue dinner on the island beach."
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "theme": "Chera Dwip & Return",
+        "activities": [
+          {
+            "time": "07:00 AM",
+            "title": "Chera Dwip",
+            "description": "Take a trawler or beach bike to Chera Dwip (the southernmost point of Bangladesh)."
+          },
+          {
+            "time": "03:00 PM",
+            "title": "Return Ship",
+            "description": "Board the return ship from St. Martin to Teknaf."
+          },
+          {
+            "time": "06:30 PM",
+            "title": "Back to Cox's Bazar",
+            "description": "Bus/Jeep transfer from Teknaf back to Cox's Bazar hotel."
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "theme": "Relax & Home",
+        "activities": [
+          {
+            "time": "10:00 AM",
+            "title": "Shopping",
+            "description": "Visit the Burmese Market for pickles, sandalwood, and souvenirs."
+          },
+          {
+            "time": "02:00 PM",
+            "title": "Final Lunch",
+            "description": "Lunch with 'Kala Bhuna' or dried fish curry (Shutki)."
+          },
+          {
+            "time": "09:00 PM",
+            "title": "Departure",
+            "description": "Board the AC Night Coach back to Dhaka."
+          }
+        ]
+      }
+    ],
+    "tips": [
+      "Ship tickets for St. Martin must be booked 3-5 days in advance during peak season.",
+      "Carry your National ID (NID) card; it is mandatory for the St. Martin travel pass.",
+      "Network coverage (Teletalk/Robi) is better on St. Martin than other operators.",
+      "Sea sickness medication is recommended for the ship journey."
+    ]
+  }
+]
+
+
+
+
+
+
+
+
+[
+  {
+    "trip_id": "tour_bd_ctg_grand_014",
+    "title": "14-Day Grand Chittagong Expedition",
+    "destination_type": "Expedition (Hill-Beach-Island)",
+    "duration": "14 Days, 13 Nights",
+    "estimated_budget_bdt": 35000,
+    "difficulty_level": "High (Includes Trekking)",
+    "best_time_to_visit": "November to February (Winter is best for trekking)",
+    "tags": [
+      "Adventure",
+      "Trekking",
+      "Luxury Resort",
+      "Scuba Diving",
+      "Slow Travel"
+    ],
+    "overview": "A 2-week immersive journey through the southeastern belt of Bangladesh. From the deep wild trails of Nafakhum in Bandarban to the surfing waves of Cox's Bazar and the coral reefs of St. Martin's Island. Designed for travelers who want to experience it all at a relaxed pace.",
+    "logistics": {
+      "transport_mode": "Private AC Bus / 4x4 Jeep / Tourist Ship",
+      "start_location": "Dhaka",
+      "end_location": "Dhaka",
+      "accommodation_type": "Mixed (Eco-Resorts in Hills, Beach Resorts in Cox's)",
+      "group_size_recommendation": "4 Persons (Optimal for Jeep/Boat rental)"
+    },
+    "budget_breakdown": [
+      {
+        "category": "Transport (Long Haul)",
+        "item": "Dhaka-Bandarban, Cox's-Dhaka (AC Bus)",
+        "cost_bdt": 3500,
+        "notes": "Relax/Hyundai/Saintmartin Paribahan"
+      },
+      {
+        "category": "Transport (Internal)",
+        "item": "Chander Gari (Thanchi), Boat (Remakri), Bus (Cox's), Ship",
+        "cost_bdt": 4500,
+        "notes": "Cost per person based on group sharing"
+      },
+      {
+        "category": "Accommodation",
+        "item": "13 Nights (Resorts & Eco-Cottages)",
+        "cost_bdt": 15000,
+        "notes": "Avg 1150 BDT/night/person (Twin/Quad sharing in good resorts)"
+      },
+      {
+        "category": "Food",
+        "item": "All meals + Snacks for 14 days",
+        "cost_bdt": 10000,
+        "notes": "Avg 700+ BDT per day (Mix of local and resort food)"
+      },
+      {
+        "category": "Sightseeing & Guides",
+        "item": "Guide for Nafakhum, Surfing Instructor, Entry Fees",
+        "cost_bdt": 2000,
+        "notes": "Mandatory guide fees included"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": "1",
+        "theme": "Into the Hills",
+        "location": "Bandarban (Thanchi)",
+        "activities": [
+          {
+            "time": "07:00 AM",
+            "title": "Arrival",
+            "description": "Reach Bandarban town. Breakfast and transfer to Thanchi via Chander Gari (4 hours scenic drive)."
+          },
+          {
+            "time": "02:00 PM",
+            "title": "Sangu River Boat Ride",
+            "description": "Lunch at Thanchi. Take a boat ride on the Sangu River towards Remakri."
+          },
+          {
+            "time": "06:00 PM",
+            "title": "Remakri Stay",
+            "description": "Night stay at an Eco-Cottage in Remakri. Experience tribal lifestyle."
+          }
+        ]
+      },
+      {
+        "day": "2",
+        "theme": "The Niagara of Bengal",
+        "location": "Nafakhum Waterfall",
+        "activities": [
+          {
+            "time": "07:00 AM",
+            "title": "Trek to Nafakhum",
+            "description": "Start trekking from Remakri to Nafakhum waterfall (approx. 2-3 hours walking)."
+          },
+          {
+            "time": "11:00 AM",
+            "title": "Waterfall Bath",
+            "description": "Swimming and relaxing at Nafakhum falls."
+          },
+          {
+            "time": "04:00 PM",
+            "title": "Return to Thanchi",
+            "description": "Trek back to Remakri and take a boat back to Thanchi for night stay."
+          }
+        ]
+      },
+      {
+        "day": "3",
+        "theme": "Above the Clouds",
+        "location": "Nilgiri",
+        "activities": [
+          {
+            "time": "08:00 AM",
+            "title": "Journey to Nilgiri",
+            "description": "Drive from Thanchi back towards Bandarban, stopping at Nilgiri Resort."
+          },
+          {
+            "time": "02:00 PM",
+            "title": "Resort Relaxation",
+            "description": "Check-in at Nilgiri Hill Resort (Army managed). Enjoy lunch with a view."
+          },
+          {
+            "time": "06:00 PM",
+            "title": "Sunset & Clouds",
+            "description": "Watch the clouds float below your feet. Night stay at Nilgiri."
+          }
+        ]
+      },
+      {
+        "day": "4",
+        "theme": "Farewell Hills",
+        "location": "Bandarban Town",
+        "activities": [
+          {
+            "time": "10:00 AM",
+            "title": "Chimbuk & Shoilo Propat",
+            "description": "Drive down from Nilgiri, visiting Chimbuk Hill and Shoilo Propat waterfall."
+          },
+          {
+            "time": "02:00 PM",
+            "title": "Transfer to Cox's Bazar",
+            "description": "Take a private jeep or bus from Bandarban to Cox's Bazar (3 hours)."
+          },
+          {
+            "time": "08:00 PM",
+            "title": "Beach Dinner",
+            "description": "Check-in at Cox's Bazar and have a seafood dinner."
+          }
+        ]
+      },
+      {
+        "day": "5",
+        "theme": "Island Hopping",
+        "location": "Maheshkhali",
+        "activities": [
+          {
+            "time": "09:00 AM",
+            "title": "Maheshkhali Tour",
+            "description": "Take a speedboat from Kastury Ghat to Maheshkhali Island."
+          },
+          {
+            "time": "11:00 AM",
+            "title": "Adinath Temple",
+            "description": "Climb the stairs to visit the historic Adinath Temple."
+          },
+          {
+            "time": "03:00 PM",
+            "title": "Rakhine Market",
+            "description": "Visit the Rakhine village and market before returning to mainland."
+          }
+        ]
+      },
+      {
+        "day": "6",
+        "theme": "Secluded Beaches",
+        "location": "Sonadia / Pechar Dwip",
+        "activities": [
+          {
+            "time": "10:00 AM",
+            "title": "Sonadia Island Trip",
+            "description": "Day trip to Sonadia Island to see red crabs and mangroves."
+          },
+          {
+            "time": "04:00 PM",
+            "title": "Check-in Mermaid Resort",
+            "description": "Move to a premium eco-resort (like Mermaid Beach Resort) in Pechar Dwip for seclusion."
+          }
+        ]
+      },
+      {
+        "day": "7-9",
+        "theme": "Surf & Chill",
+        "location": "Cox's Bazar (Marine Drive)",
+        "activities": [
+          {
+            "title": "Surfing Lessons",
+            "description": "Take a half-day surfing lesson with a local surf club (e.g., Surfing Bangladesh)."
+          },
+          {
+            "title": "Marine Drive Long Drive",
+            "description": "Hire a tuk-tuk for a slow ride along the Marine Drive road."
+          },
+          {
+            "title": "Sunset BBQ",
+            "description": "Enjoy private BBQ dinners at the resort."
+          }
+        ]
+      },
+      {
+        "day": "10",
+        "theme": "Blue Water Voyage",
+        "location": "Saint Martin's Island",
+        "activities": [
+          {
+            "time": "06:00 AM",
+            "title": "Ship to Island",
+            "description": "Bus to Teknaf and board the ship to St. Martin's."
+          },
+          {
+            "time": "02:00 PM",
+            "title": "Island Life",
+            "description": "Check-in at a beachside resort (West Beach side recommended for sunset)."
+          }
+        ]
+      },
+      {
+        "day": "11-13",
+        "theme": "Coral Paradise",
+        "location": "Saint Martin's & Chera Dwip",
+        "activities": [
+          {
+            "title": "Scuba Diving",
+            "description": "Experience Scuba Diving at the 'Oceanic Scuba Dive Center'."
+          },
+          {
+            "title": "Chera Dwip Exploration",
+            "description": "Visit Chera Dwip during low tide for crystal clear water."
+          },
+          {
+            "title": "Cycling",
+            "description": "Rent bicycles and ride around the entire island circumference."
+          },
+          {
+            "title": "Kheyal",
+            "description": "Enjoy the starry night sky (low light pollution) and bio-luminescent plankton (if lucky)."
+          }
+        ]
+      },
+      {
+        "day": "14",
+        "theme": "The Return",
+        "location": "Dhaka",
+        "activities": [
+          {
+            "time": "03:00 PM",
+            "title": "Return Ship",
+            "description": "Take the ship back to Teknaf."
+          },
+          {
+            "time": "06:30 PM",
+            "title": "Bus to Dhaka",
+            "description": "Board the AC sleeping coach for a comfortable overnight journey back to Dhaka."
+          }
+        ]
+      }
+    ],
+    "tips": [
+      "Thanchi and Nafakhum are in remote areas; ensure you have a registered guide from the BGB camp.",
+      "Carry good trekking sandals (not sneakers) for the slippery trails of Nafakhum.",
+      "Cash is king in Thanchi and St. Martin's; ATMs are scarce.",
+      "The budget assumes sharing rooms (2-4 pax); for solo travelers, the cost will increase significantly."
+    ]
+  }
+]
+
+
+
+
+
+
+
+
+[
+  {
+    "trip_id": "dest_bd_sajek_valley_001",
+    "title": "Sajek Valley: The Kingdom of Clouds",
+    "destination_type": "Hill Station",
+    "region": "Rangamati (Accessed via Khagrachari)",
+    "duration": "2 Days, 1 Night (Standard Stay)",
+    "estimated_budget_bdt": 5500,
+    "difficulty_level": "Easy to Moderate",
+    "best_time_to_visit": "Round the year (Winter for chill, Monsoon for clouds)",
+    "tags": [
+      "Clouds",
+      "Resort Life",
+      "Sunrise",
+      "Photography",
+      "Lush Green"
+    ],
+    "overview": "Sajek Valley is the most famous hill station in Bangladesh, located 1,800 feet above sea level. It offers a unique experience of watching clouds play right below your balcony. Known for its disciplined environment, bamboo cottages, and the beautiful Ruilui and Konglak Paras.",
+    "logistics": {
+      "nearest_city": "Khagrachari (60 km away)",
+      "transport_mode": "Chander Gari (Jeep) is mandatory from Khagrachari/Dighinala",
+      "entry_requirement": "Army Escort mandatory (Twice daily: 10:00 AM & 03:00 PM)",
+      "accommodation": "Resorts ranging from Budget (Bamboo cottage) to Premium (Glass walled)",
+      "facilities": {
+        "electricity": "Solar & Generator (Limited hours: 6 PM - 11 PM)",
+        "network": "Robi & Teletalk (Strong), Grameenphone/Banglalink (Weak/None)",
+        "water": "Scarce, bought by buckets in some budget resorts"
+      }
+    },
+    "budget_breakdown": [
+      {
+        "category": "Transport (Dhaka-Khagrachari)",
+        "item": "Bus Ticket (Return)",
+        "cost_bdt": 1800,
+        "notes": "Non-AC direct bus"
+      },
+      {
+        "category": "Transport (Jeep)",
+        "item": "Chander Gari Reserve (Khagrachari-Sajek-Return)",
+        "cost_bdt": 2000,
+        "notes": "Per person share (Total Jeep fare ~9,000-11,000 BDT for 2 days)"
+      },
+      {
+        "category": "Accommodation",
+        "item": "1 Night Resort Stay",
+        "cost_bdt": 1500,
+        "notes": "Standard cottage (Twin/Triple share)"
+      },
+      {
+        "category": "Food",
+        "item": "4 Meals in Sajek",
+        "cost_bdt": 1200,
+        "notes": "Bamboo Chicken, Bhorta, Rice package"
+      },
+      {
+        "category": "Entry Fees",
+        "item": "Vehicle Entry & Park Fees",
+        "cost_bdt": 100,
+        "notes": "Paid at Baghaihat checkpost"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "theme": "Ascending to Clouds",
+        "activities": [
+          {
+            "time": "08:00 AM",
+            "title": "Jeep Boarding",
+            "description": "Start from Khagrachari town by Chander Gari."
+          },
+          {
+            "time": "10:00 AM",
+            "title": "Baghaihat Escort",
+            "description": "Report at Baghaihat Army Camp. The escort starts journey towards Sajek."
+          },
+          {
+            "time": "12:30 PM",
+            "title": "Welcome to Sajek",
+            "description": "Enter Ruilui Para (Main Sajek). Check-in to resort and freshen up."
+          },
+          {
+            "time": "02:00 PM",
+            "title": "Lunch",
+            "description": "Lunch with Pahari Chicken cooked inside Bamboo."
+          },
+          {
+            "time": "04:30 PM",
+            "title": "Sunset at Helipad",
+            "description": "Walk to Helipad-1 or Helipad-2. Sit on the edge and watch the sun go down beneath the clouds."
+          },
+          {
+            "time": "08:00 PM",
+            "title": "Night Ambience",
+            "description": "Stroll through the single road of Sajek, drink coffee at local cafes, and enjoy the silence."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "theme": "Peak & Descent",
+        "activities": [
+          {
+            "time": "05:00 AM",
+            "title": "Konglak Sunrise",
+            "description": "Hike/Take a bike to Konglak Para (Highest point). Witness the sunrise over the Mizoram hills."
+          },
+          {
+            "time": "08:00 AM",
+            "title": "Breakfast & Checkout",
+            "description": "Have breakfast (Khichuri/Paratha) and pack bags."
+          },
+          {
+            "time": "09:30 AM",
+            "title": "Stone Garden",
+            "description": "Quick visit to the Stone Garden (if time permits) before lining up for escort."
+          },
+          {
+            "time": "10:00 AM",
+            "title": "Return Escort",
+            "description": "Convoy starts journey back to Khagrachari."
+          },
+          {
+            "time": "01:00 PM",
+            "title": "Drop at Khagrachari",
+            "description": "End of Sajek trip at Khagrachari town."
+          }
+        ]
+      }
+    ],
+    "tips": [
+      "Book resorts well in advance for weekends (Thu-Sat).",
+      "Carry NID/Passport copy (Required for entry permit).",
+      "Do not take photos of military personnel or installations.",
+      "Respect the local indigenous culture; ask before taking photos of people.",
+      "Carry cash; bKash is available but network can be unstable."
+    ]
+  }
+]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[
+  {
+    "trip": {
+      "name": "Lalbagh Fort History & Old Dhaka Cuisine",
+      "from": "Dhaka (New Market/Gulistan)",
+      "duration_days": 0.5,
+      "total_budget": 550,
+      "assumptions": "Afternoon trip, Historical Interest, Local Transport & Food"
+    },
+    "budget_breakdown": [
+      {
+        "category": "Transport",
+        "item": "Rickshaw (New Market to Lalbagh) Round Trip",
+        "cost_bdt": 120,
+        "sources": ["Local Rate"]
+      },
+      {
+        "category": "Ticket",
+        "item": "Entry Fee (Bangladeshi Citizen)",
+        "cost_bdt": 30,
+        "sources": ["Official Rate"]
+      },
+      {
+        "category": "Food",
+        "item": "Old Dhaka Biryani/Morog Polao (Royal/Nanna)",
+        "cost_bdt": 350,
+        "sources": ["Restaurant Menu"]
+      },
+      {
+        "category": "Misc",
+        "item": "Water & Shoe keeping fee",
+        "cost_bdt": 50,
+        "sources": ["Estimated"]
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Mughal Architecture & Culinary Delight",
+        "schedule": [
+          "02:00 PM: Reach Lalbagh Fort Gate",
+          "02:15 PM: Purchase ticket and enter the complex",
+          "02:30 PM: Visit Pari Bibi's Tomb and the Shahi Mosque",
+          "03:15 PM: Explore the Diwan-i-Aam (Museum/Residence)",
+          "04:00 PM: Walk around the gardens and photography",
+          "05:00 PM: Exit fort and take a rickshaw to a nearby Biryani house",
+          "05:30 PM: Enjoy authentic Old Dhaka Biryani",
+          "06:30 PM: Return trip"
+        ]
+      }
+    ],
+    "tips": [
+      "The Fort is CLOSED on Sundays and Monday mornings",
+      "Photography is strictly prohibited inside the museum area",
+      "Traffic in Old Dhaka can be extreme, so keep buffer time"
+    ]
+  }
+]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[
+  {
+    "trip_id": "dest_bd_bandarban_relax_001",
+    "title": "Bandarban Leisure: Nilgiri & Nilachal",
+    "trip_type": "Relaxation & Sightseeing",
+    "route": "Bandarban Town -> Nilgiri -> Chimbuk -> Nilachal",
+    "duration": "2 Days, 1 Night",
+    "estimated_budget_bdt": 5500,
+    "difficulty_level": "Easy",
+    "best_time_to_visit": "Round the Year (Monsoon for clouds)",
+    "logistics": {
+      "transport": "Chander Gari (Jeep) rental from town",
+      "accommodation": "Hotel in Bandarban Sadar or Resort in Nilgiri",
+      "permit": "Not required for general spots"
+    },
+    "budget_breakdown": [
+      {
+        "item": "Dhaka-Bandarban Bus (Return)",
+        "cost_bdt": 1800,
+        "type": "Non-AC"
+      },
+      {
+        "item": "Jeep Reserve (Nilgiri, Chimbuk, Nilachal)",
+        "cost_bdt": 1200,
+        "type": "Shared per person (Group of 5-6)"
+      },
+      {
+        "item": "Hotel Stay (Town)",
+        "cost_bdt": 1000,
+        "type": "Standard AC Room (Shared)"
+      },
+      {
+        "item": "Food & Entry Fees",
+        "cost_bdt": 1500,
+        "type": "2 Days meals"
+      }
+    ],
+    "highlights": [
+      "Touching clouds at Nilgiri",
+      "Sunset view from Nilachal",
+      "Shoilo Propat Waterfall"
+    ]
+  },
+  {
+    "trip_id": "dest_bd_bandarban_trek_002",
+    "title": "Keokradong Peak Challenge: Boga Lake",
+    "trip_type": "Trekking & Adventure",
+    "route": "Ruma Bazar -> Boga Lake -> Keokradong Peak",
+    "duration": "3 Days, 2 Nights",
+    "estimated_budget_bdt": 7000,
+    "difficulty_level": "Moderate to High",
+    "best_time_to_visit": "Winter (Comfortable Trek) or Monsoon (Greenery but slippery)",
+    "logistics": {
+      "transport": "Local Bus to Ruma + 4x4 Jeep + Trekking",
+      "accommodation": "Tribal Wooden Cottage (Boga Lake/Darjeeling Para)",
+      "permit": "Mandatory Army Permission from Ruma Garrison",
+      "guide": "Mandatory registered guide from Ruma Bazar"
+    },
+    "budget_breakdown": [
+      {
+        "item": "Dhaka-Bandarban Bus (Return)",
+        "cost_bdt": 1800,
+        "type": "Non-AC"
+      },
+      {
+        "item": "Bandarban-Ruma Transport",
+        "cost_bdt": 400,
+        "type": "Local Bus/Jeep"
+      },
+      {
+        "item": "Ruma-Boga Lake Jeep",
+        "cost_bdt": 1000,
+        "type": "Shared Jeep (One way)"
+      },
+      {
+        "item": "Guide & Permission Fees",
+        "cost_bdt": 1000,
+        "type": "Per person share (Mandatory)"
+      },
+      {
+        "item": "Cottage Stay & Food",
+        "cost_bdt": 2800,
+        "type": "3 days (Simple tribal food & stay)"
+      }
+    ],
+    "highlights": [
+      "Night stay beside mystical Boga Lake",
+      "Standing on Keokradong (one of the highest peaks)",
+      "Star gazing at Darjeeling Para"
+    ]
+  },
+  {
+    "trip_id": "dest_bd_bandarban_wild_003",
+    "title": "Wild Thanchi: Nafakhum Waterfall",
+    "trip_type": "Extreme Adventure & Water Trail",
+    "route": "Thanchi -> Remakri -> Nafakhum",
+    "duration": "3 Days, 2 Nights",
+    "estimated_budget_bdt": 8500,
+    "difficulty_level": "High (Boat ride + Rocky Trek)",
+    "best_time_to_visit": "Winter (Clear water) or Post-Monsoon (Full flow)",
+    "logistics": {
+      "transport": "Bus to Thanchi + Engine Boat (Sangu River)",
+      "accommodation": "Tribal Homestay at Remakri",
+      "permit": "BGB Permission required at Thanchi",
+      "guide": "Mandatory"
+    },
+    "budget_breakdown": [
+      {
+        "item": "Dhaka-Bandarban Bus (Return)",
+        "cost_bdt": 1800,
+        "type": "Non-AC"
+      },
+      {
+        "item": "Bandarban-Thanchi Bus",
+        "cost_bdt": 600,
+        "type": "Local Bus Return"
+      },
+      {
+        "item": "Thanchi-Remakri Boat Reserve",
+        "cost_bdt": 2500,
+        "type": "Per person share (Boat fits 4-5 pax)"
+      },
+      {
+        "item": "Guide Fee",
+        "cost_bdt": 1000,
+        "type": "3 Days Service"
+      },
+      {
+        "item": "Food & Stay (Remakri)",
+        "cost_bdt": 2600,
+        "type": "Local meals and cottage"
+      }
+    ],
+    "highlights": [
+      "Scenic Sangu River boat journey",
+      "Nafakhum: The Niagara of Bangladesh",
+      "Remakri Canal rocky trail"
+    ]
+  }
+]
+
+
+
+
+
+[
+  {
+    "trip_id": "dest_bd_rangamati_classic_001",
+    "title": "Rangamati Classics: Hanging Bridge & Shuvolong",
+    "trip_type": "Sightseeing & Lake Cruise",
+    "route": "Rangamati Town -> Hanging Bridge -> Shuvolong Waterfall -> Rajban Vihar",
+    "duration": "2 Days, 1 Night",
+    "estimated_budget_bdt": 6500,
+    "difficulty_level": "Easy",
+    "best_time_to_visit": "Monsoon (For full waterfall flow) or Winter (For pleasant lake weather)",
+    "logistics": {
+      "transport": "Dhaka to Rangamati Sadar Bus (Direct)",
+      "local_transport": "Reserve Engine Boat (Trawler) is mandatory for Shuvolong",
+      "accommodation": "Parjatan Motel, Private Hotels (Old Bus Stand/Reserve Bazar)",
+      "special_note": "Boat fare is high if not shared. Groups save money here."
+    },
+    "budget_breakdown": [
+      {
+        "item": "Dhaka-Rangamati Bus (Return)",
+        "cost_bdt": 1800,
+        "type": "Non-AC (Hanif/Shyamoli/Saintmartin)"
+      },
+      {
+        "item": "Lake Boat Reserve (Full Day)",
+        "cost_bdt": 2500,
+        "type": "Per Boat Cost (Shareable by 10-15 people. For couples, small boats ~1500)"
+      },
+      {
+        "item": "Hotel Stay",
+        "cost_bdt": 1500,
+        "type": "Standard AC Room (Twin Share)"
+      },
+      {
+        "item": "Food & Entry Fees",
+        "cost_bdt": 1500,
+        "type": "Local Bamboo Chicken + Park tickets"
+      }
+    ],
+    "highlights": [
+      "Walking on the Iconic Hanging Bridge",
+      "Boat ride through the Kaptai Lake gorges",
+      "Shuvolong Waterfall (best in rainy season)",
+      "Buddhist heritage at Rajban Vihar"
+    ]
+  },
+  {
+    "trip_id": "dest_bd_kaptai_kayaking_002",
+    "title": "Kaptai Escape: Kayaking & Eco Park",
+    "trip_type": "Adventure & Water Sports",
+    "route": "Dhaka -> Kaptai (Assam Basti Route) -> Sheikh Russel Park",
+    "duration": "1 Day, 2 Nights (Night Coach Journey)",
+    "estimated_budget_bdt": 4500,
+    "difficulty_level": "Easy",
+    "best_time_to_visit": "Round the year",
+    "logistics": {
+      "transport": "Dhaka to Kaptai Bus (Direct - Different terminal than Rangamati Sadar)",
+      "local_transport": "CNG / Auto Rickshaw",
+      "accommodation": "Resorts near Beranyachhari or Camping",
+      "activity": "Kayaking is the main attraction"
+    },
+    "budget_breakdown": [
+      {
+        "item": "Dhaka-Kaptai Bus (Return)",
+        "cost_bdt": 1700,
+        "type": "Non-AC"
+      },
+      {
+        "item": "Kayaking",
+        "cost_bdt": 400,
+        "type": "Per hour per person"
+      },
+      {
+        "item": "Accommodation (Resort)",
+        "cost_bdt": 1200,
+        "type": "Budget friendly resorts available"
+      },
+      {
+        "item": "Food (Fresh Lake Fish)",
+        "cost_bdt": 1200,
+        "type": "Local restaurants"
+      }
+    ],
+    "highlights": [
+      "Kayaking on crystal clear green water",
+      "Cable car ride at Sheikh Russel Eco Park",
+      "Scenic drive on the Kaptai-Rangamati connecting road",
+      "Navy Camp Picnic Spot"
+    ]
+  }
+]
+
+
+
+
+
+[
+  {
+    "trip_id": "dest_bd_sylhet_tea_001",
+    "title": "Sylhet & Srimangal: Tea Gardens & Swamp Forest",
+    "trip_type": "Nature & Relaxation",
+    "route": "Dhaka -> Srimangal -> Sylhet (Jaflong/Ratargul) -> Dhaka",
+    "duration": "3 Days, 2 Nights",
+    "estimated_budget_bdt": 7500,
+    "difficulty_level": "Easy",
+    "best_time_to_visit": "Monsoon (for Ratargul/Waterfalls) or Winter (for Tea Gardens)",
+    "logistics": {
+      "transport": "Train (Upaban/Parabat Express) or Bus (Ena/Hanif)",
+      "local_transport": "CNG / Leguna reserve is best for sightseeing",
+      "accommodation": "Eco Resorts in Srimangal, Hotels in Sylhet City",
+      "special_note": "Train tickets must be booked 10 days in advance online."
+    },
+    "budget_breakdown": [
+      {
+        "item": "Dhaka-Sylhet/Srimangal Transport",
+        "cost_bdt": 1200,
+        "type": "Train (Shovan Chair) or Bus (Non-AC)"
+      },
+      {
+        "item": "Local Transport (CNG/Boat)",
+        "cost_bdt": 2500,
+        "type": "Reserve for Ratargul Boat & Jaflong Trip (Shared)"
+      },
+      {
+        "item": "Accommodation (2 Nights)",
+        "cost_bdt": 2000,
+        "type": "1 Night Srimangal (Resort) + 1 Night Sylhet (Hotel)"
+      },
+      {
+        "item": "Food",
+        "cost_bdt": 1800,
+        "type": "Famous Panshi/Pach Bhai meal + 7 Layer Tea"
+      }
+    ],
+    "highlights": [
+      "Cycling through Lawachara National Park",
+      "Boat ride in Ratargul Swamp Forest",
+      "Crystal clear water at Lalakhal/Bichnakandi",
+      "Sipping 7-Layer Tea at Nilkantha"
+    ]
+  },
+  {
+    "trip_id": "dest_bd_haor_houseboat_002",
+    "title": "Tanguar Haor: The Floating Experience",
+    "trip_type": "Houseboat & Water",
+    "route": "Dhaka -> Sunamganj -> Tahirpur -> Haor (Houseboat)",
+    "duration": "2 Days, 1 Night (Standard Weekend Package)",
+    "estimated_budget_bdt": 6500,
+    "difficulty_level": "Easy (Relaxed)",
+    "best_time_to_visit": "June to September (Monsoon - Full Water)",
+    "logistics": {
+      "transport": "Dhaka-Sunamganj Bus (Direct)",
+      "local_transport": "Sunamganj to Tahirpur via CNG/Bike",
+      "accommodation": "Wooden Houseboat (Premium/Standard)",
+      "special_note": "Most houseboats sell 'All Inclusive' packages (Food + Stay + Local Boat)."
+    },
+    "budget_breakdown": [
+      {
+        "item": "Dhaka-Sunamganj Bus (Return)",
+        "cost_bdt": 1600,
+        "type": "Ena/Shyamoli (Non-AC)"
+      },
+      {
+        "item": "Sunamganj-Tahirpur Transfer",
+        "cost_bdt": 400,
+        "type": "CNG/Bike share"
+      },
+      {
+        "item": "Houseboat Package (2 Days)",
+        "cost_bdt": 4500,
+        "type": "Includes 5 meals, snacks, cabin stay, and small boat for Niladri Lake"
+      }
+    ],
+    "highlights": [
+      "Spending 24 hours on a floating wooden boat",
+      "Swimming in the clear water of Haor",
+      "Niladri Lake (Limestone Lake)",
+      "Shimul Bagan (Flower Garden - if Spring)"
+    ]
+  },
+  {
+    "trip_id": "dest_bd_kuakata_beach_003",
+    "title": "Kuakata: Daughter of the Sea",
+    "trip_type": "Beach & Mangrove",
+    "route": "Dhaka -> Kuakata (Direct Launch/Bus)",
+    "duration": "3 Days, 2 Nights",
+    "estimated_budget_bdt": 6000,
+    "difficulty_level": "Easy",
+    "best_time_to_visit": "Winter (Ras Mela) or Round the year",
+    "logistics": {
+      "transport": "Double Decker Launch (Sadarghat) or Bus via Padma Bridge",
+      "local_transport": "Motorbike or Van for beach hopping",
+      "accommodation": "Hotels near Zero Point",
+      "special_note": "Only place in Bangladesh to see both Sunrise and Sunset from the same beach."
+    },
+    "budget_breakdown": [
+      {
+        "item": "Dhaka-Kuakata Transport",
+        "cost_bdt": 2000,
+        "type": "Bus (AC via Padma Bridge) or Launch Deck"
+      },
+      {
+        "item": "Local Sightseeing (Bike)",
+        "cost_bdt": 1000,
+        "type": "Bike reserve for Gangamati, Red Crab Beach, Lebur Chor"
+      },
+      {
+        "item": "Accommodation (2 Nights)",
+        "cost_bdt": 1500,
+        "type": "Standard Hotel (Twin share)"
+      },
+      {
+        "item": "Food (Sea Fish)",
+        "cost_bdt": 1500,
+        "type": "Fresh Tuna/Crab fry and meals"
+      }
+    ],
+    "highlights": [
+      "Witnessing both Sunrise and Sunset",
+      "Red Crab Beach (Lal Kakrar Chor)",
+      "Fatra'r Chor (Mangrove forest part of Sundarbans)",
+      "Misripara Buddhist Temple"
+    ]
+  }
+]
+
+
+
+
+
+
+[
+  {
+    "trip_id": "dest_bd_khagrachari_budget_001",
+    "title": "Khagrachari Backpacking: Caves & Falls",
+    "trip_type": "Budget Adventure",
+    "route": "Dhaka -> Khagrachari -> Alutila -> Risang -> Dhaka",
+    "duration": "2 Days, 3 Nights (Including Travel)",
+    "estimated_budget_bdt": 4500,
+    "difficulty_level": "Moderate (Walking involved)",
+    "best_time_to_visit": "Monsoon (For Waterfall) or Winter",
+    "logistics": {
+      "transport": "Non-AC Bus (Dhaka-Khagrachari)",
+      "local_transport": "CNG / Auto Rickshaw (Shared or Reserve)",
+      "accommodation": "Budget Hotels near Shapla Chattar",
+      "special_note": "CNG is the most economical way to visit Alutila and Risang for small groups (2-3 pax)."
+    },
+    "budget_breakdown": [
+      {
+        "item": "Dhaka-Khagrachari Bus (Return)",
+        "cost_bdt": 1600,
+        "type": "Non-AC (Shanti/S.Alam)"
+      },
+      {
+        "item": "Local Transport (CNG)",
+        "cost_bdt": 800,
+        "type": "Per person share (CNG reserve ~1500 BDT for all spots)"
+      },
+      {
+        "item": "Accommodation",
+        "cost_bdt": 1000,
+        "type": "Budget Hotel (Twin Share)"
+      },
+      {
+        "item": "Food & Entry Fees",
+        "cost_bdt": 1100,
+        "type": "Local Pahari food & Cave entry"
+      }
+    ],
+    "highlights": [
+      "Walking through the dark Alutila Cave with a torch",
+      "Sliding down the rocky slope of Risang Waterfall",
+      "Sunset view from Tareng"
+    ]
+  },
+  {
+    "trip_id": "dest_bd_khagrachari_comfort_002",
+    "title": "Khagrachari Leisure: Hills & Heritage",
+    "trip_type": "Comfort & Family",
+    "route": "Dhaka -> Khagrachari -> Alutila -> Risang -> Zila Parishad Park",
+    "duration": "2 Days, 2 Nights",
+    "estimated_budget_bdt": 7500,
+    "difficulty_level": "Easy",
+    "best_time_to_visit": "Winter (November - February)",
+    "logistics": {
+      "transport": "AC Bus (Saintmartin/Hanif/Shanti)",
+      "local_transport": "Reserved Chander Gari (Jeep)",
+      "accommodation": "Parjatan Motel or Premium Hotels",
+      "special_note": "Chander Gari is recommended for larger groups (8-10 pax) for better stability on hilly roads."
+    },
+    "budget_breakdown": [
+      {
+        "item": "Dhaka-Khagrachari Bus (Return)",
+        "cost_bdt": 2400,
+        "type": "AC Bus"
+      },
+      {
+        "item": "Jeep Reserve (Full Day)",
+        "cost_bdt": 1500,
+        "type": "Per person share (Jeep fare ~4000-5000 BDT)"
+      },
+      {
+        "item": "Accommodation",
+        "cost_bdt": 2000,
+        "type": "Parjatan Motel (AC Room)"
+      },
+      {
+        "item": "Food & Others",
+        "cost_bdt": 1600,
+        "type": "System Restaurant (Traditional Platter)"
+      }
+    ],
+    "highlights": [
+      "Hanging Bridge at Zila Parishad Park",
+      "Traditional Lunch at System/Pangkhaiya Para",
+      "Alutila Mysterious Cave",
+      "Risang Waterfall"
+    ]
+  }
+]
+
+
+
+
+
+
+
+
+
+
+
+[
+  {
+    "trip_id": "dest_bd_sonargaon_heritage_001",
+    "title": "Sonargaon Day Trip: Panam Nagar & Folk Art Museum",
+    "destination_type": "Historical & Heritage",
+    "region": "Narayanganj (Near Dhaka)",
+    "duration": "1 Day (Day Trip)",
+    "estimated_budget_bdt": 1500,
+    "difficulty_level": "Easy",
+    "best_time_to_visit": "Winter (October to March) for pleasant walking weather",
+    "tags": [
+      "History",
+      "Architecture",
+      "Museum",
+      "Photography",
+      "Family Trip"
+    ],
+    "overview": "A journey back in time to the ancient capital of Bengal. Explore the hauntingly beautiful abandoned merchant city of Panam Nagar and dive into the rich cultural history at the Folk Art & Craft Museum (Lok Shilpa Jadughar). Perfect for a quick escape from Dhaka.",
+    "logistics": {
+      "nearest_city": "Dhaka (27 km away)",
+      "transport_mode": "Bus (Gulistan to Mograpara) / Personal Car",
+      "entry_requirement": "Ticket required for both Museum and Panam Nagar",
+      "opening_hours": {
+        "museum": "Closed on Wednesday & Thursday. Open Friday-Tuesday (9 AM - 5 PM).",
+        "panam_nagar": "Closed on Sunday. Open Monday (2 PM - 5 PM) and Tuesday-Saturday (9 AM - 5 PM)."
+      },
+      "facilities": {
+        "parking": "Available at Museum premises",
+        "food": "Local restaurants available near Museum gate",
+        "washroom": "Available inside Museum complex"
+      }
+    },
+    "budget_breakdown": [
+      {
+        "category": "Transport (Dhaka-Sonargaon)",
+        "item": "Bus Fare (Gulistan - Mograpara - Gulistan)",
+        "cost_bdt": 150,
+        "notes": "Sonargaon Paribahan / Borak AC Bus"
+      },
+      {
+        "category": "Local Transport",
+        "item": "Rickshaw/Auto (Mograpara - Museum - Panam - Mograpara)",
+        "cost_bdt": 200,
+        "notes": "Reserve for the whole loop recommended"
+      },
+      {
+        "category": "Entry Fees",
+        "item": "Museum + Panam Nagar Tickets",
+        "cost_bdt": 100,
+        "notes": "Museum: 50 Tk, Panam Nagar: 15 Tk (Locals). Foreigners pay higher."
+      },
+      {
+        "category": "Food",
+        "item": "Lunch & Snacks",
+        "cost_bdt": 500,
+        "notes": "Rice, Vorta, Fish at local hotels near Museum gate"
+      },
+      {
+        "category": "Boat Ride",
+        "item": "Boat ride inside Museum Lake (Optional)",
+        "cost_bdt": 200,
+        "notes": "Per boat (Shareable)"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "theme": "Lost Capital Tour",
+        "activities": [
+          {
+            "time": "08:00 AM",
+            "title": "Start from Dhaka",
+            "description": "Take a bus from Gulistan (Golap Shah Mazar) bound for Mograpara/Sonargaon."
+          },
+          {
+            "time": "10:00 AM",
+            "title": "Folk Art & Craft Museum",
+            "description": "Enter the Shilpacharya Zainul Abedin Folk Art Museum. Explore the 'Baro Sardar Bari', the lake, and the rich collection of Nakshi Kantha and pottery."
+          },
+          {
+            "time": "01:00 PM",
+            "title": "Lunch",
+            "description": "Have a traditional Bengali lunch at the restaurants just outside the museum gate."
+          },
+          {
+            "time": "02:00 PM",
+            "title": "Panam Nagar",
+            "description": "Take a rickshaw to Panam Nagar (10 min away). Walk through the street of abandoned colonial buildings, once home to wealthy Hindu merchants."
+          },
+          {
+            "time": "04:00 PM",
+            "title": "Goaldi Mosque",
+            "description": "Visit the pre-Mughal Goaldi Mosque (built in 1519), a hidden gem nearby."
+          },
+          {
+            "time": "05:00 PM",
+            "title": "Return",
+            "description": "Head back to Mograpara Bus Stand and catch a bus to Dhaka."
+          }
+        ]
+      }
+    ],
+    "tips": [
+      "Avoid visiting on Wednesday (Museum closed) and Sunday (Panam Nagar closed). Tuesday is the safest day when both are fully open.",
+      "Wear comfortable walking shoes as you have to walk a lot in Panam Nagar.",
+      "Carry an umbrella or cap; Panam Nagar can get very sunny in the afternoon.",
+      "Try the 'Makhana' (sweet snack) often sold by hawkers outside the museum."
+    ]
+  }
+]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[
+  {
+    "trip_id": "dest_bd_nikli_haor_001",
+    "title": "Nikli Haor: The Floating Village",
+    "destination_type": "Haor & Water Body",
+    "region": "Kishoreganj",
+    "duration": "1 Day (Day Trip)",
+    "estimated_budget_bdt": 2000,
+    "difficulty_level": "Easy",
+    "best_time_to_visit": "Monsoon (July to September) - When water level is high",
+    "tags": ["Water", "Boat Ride", "Submerged Road", "Photography"],
+    "overview": "Nikli Haor offers a stunning view of villages floating like islands in a vast sea of water. The submerged road of Chhatirchar and the crystal clear water make it a favorite destination for monsoon day trips.",
+    "logistics": {
+      "transport_mode": "Train (Egarosindur) or Bus (Dhaka-Kishoreganj)",
+      "local_transport": "CNG from Kishoreganj to Nikli Beribadh",
+      "activity": "Boat rental from Beribadh is the main activity",
+      "food": "Fresh Haor fish available at local hotels"
+    },
+    "budget_breakdown": [
+      {
+        "category": "Transport",
+        "item": "Dhaka-Kishoreganj (Train/Bus Return)",
+        "cost_bdt": 600,
+        "notes": "Train is more comfortable"
+      },
+      {
+        "category": "Local Transport",
+        "item": "CNG (Kishoreganj-Nikli Return)",
+        "cost_bdt": 400,
+        "notes": "Shared CNG"
+      },
+      {
+        "category": "Boat Rental",
+        "item": "Boat Reserve (3-4 Hours)",
+        "cost_bdt": 500,
+        "notes": "Per person share (Group of 5-8 people)"
+      },
+      {
+        "category": "Food",
+        "item": "Lunch & Snacks",
+        "cost_bdt": 500,
+        "notes": "Rice with fresh Haor fish fry"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "theme": "Monsoon Magic",
+        "activities": [
+          {
+            "time": "07:00 AM",
+            "title": "Start Journey",
+            "description": "Take the morning train (Egarosindur Provati) from Kamalapur to Kishoreganj."
+          },
+          {
+            "time": "11:00 AM",
+            "title": "Transfer to Nikli",
+            "description": "Reach Kishoreganj station and take a CNG to Nikli Beribadh (approx 1 hour)."
+          },
+          {
+            "time": "12:30 PM",
+            "title": "Boat Ride",
+            "description": "Hire a boat. Visit Chhatirchar (the submerged road) and float around the villages."
+          },
+          {
+            "time": "02:00 PM",
+            "title": "Lunch on Boat/Land",
+            "description": "Have lunch. Some boats offer cooking facilities, or eat at Beribadh restaurants."
+          },
+          {
+            "time": "05:00 PM",
+            "title": "Return",
+            "description": "Head back to Kishoreganj station for the evening return train."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "trip_id": "dest_bd_mainamati_history_002",
+    "title": "Mainamati: The Ancient Buddhist Vihara",
+    "destination_type": "Archaeology & History",
+    "region": "Cumilla (Kotbari)",
+    "duration": "1 Day (Day Trip)",
+    "estimated_budget_bdt": 1200,
+    "difficulty_level": "Easy",
+    "best_time_to_visit": "Winter (Round the year is fine)",
+    "tags": ["History", "Archaeology", "Museum", "Buddhism"],
+    "overview": "Mainamati represents the ancient Buddhist civilization of Bengal (8th-12th century). Shalban Vihara is the center attraction, along with a rich museum and other stupas like Itakhola Mura.",
+    "logistics": {
+      "transport_mode": "Bus (Dhaka-Cumilla) - Frequent service",
+      "local_transport": "Auto Rickshaw from Alekharchar/Paduar Bazar to Kotbari",
+      "entry_fees": "Required for Museum and Shalban Vihara",
+      "special_note": "Museum is closed on Sundays & Monday mornings."
+    },
+    "budget_breakdown": [
+      {
+        "category": "Transport",
+        "item": "Dhaka-Cumilla Bus (Return)",
+        "cost_bdt": 600,
+        "notes": "Tisha/Asia Line/Royal Coach (AC/Non-AC)"
+      },
+      {
+        "category": "Local Transport",
+        "item": "Auto Rickshaw (Commute to spots)",
+        "cost_bdt": 200,
+        "notes": "Kotbari to Vihara/Mura"
+      },
+      {
+        "category": "Food",
+        "item": "Lunch & Rasmalai",
+        "cost_bdt": 400,
+        "notes": "Lunch at Highway Inn/Local + Matri Bhandar Rasmalai"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "theme": "Archaeological Walk",
+        "activities": [
+          {
+            "time": "08:00 AM",
+            "title": "Dhaka to Cumilla",
+            "description": "Bus journey from Sayedabad/Jatrabari to Cumilla Cantonment/Kotbari Bishwaroad."
+          },
+          {
+            "time": "11:00 AM",
+            "title": "Shalban Vihara",
+            "description": "Visit the 1200-year-old Buddhist monastery ruins."
+          },
+          {
+            "time": "12:30 PM",
+            "title": "Mainamati Museum",
+            "description": "See the artifacts, bronze statues, and terracotta plaques excavated from the site."
+          },
+          {
+            "time": "02:00 PM",
+            "title": "Itakhola & Rupban Mura",
+            "description": "Visit the nearby stupas located on small hillocks."
+          },
+          {
+            "time": "04:30 PM",
+            "title": "Rasmalai Break",
+            "description": "Stop by Matri Bhandar (Manoharpur) to taste the famous Rasmalai before heading back."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "trip_id": "dest_bd_gazipur_resort_003",
+    "title": "Gazipur Green Escape: Resorts & Forest",
+    "destination_type": "Staycation & Nature",
+    "region": "Gazipur",
+    "duration": "2 Days, 1 Night",
+    "estimated_budget_bdt": 6000,
+    "difficulty_level": "Relaxing",
+    "best_time_to_visit": "Round the year (Winter/Monsoon preferred)",
+    "tags": ["Luxury", "Nature", "Family", "Pool", "Forest"],
+    "overview": "A quick getaway near Dhaka offering lush greenery and premium hospitality. Visit Bhawal National Park for a forest walk and spend the night at a top-tier eco-resort like Chuti, Nokkhottrobari, or Bhawal Resort.",
+    "logistics": {
+      "transport_mode": "Personal Car or Bus (Dhaka-Gazipur)",
+      "accommodation": "Premium Eco-Resorts",
+      "booking": "Must book resorts 3-5 days in advance, especially for weekends.",
+      "facilities": "Swimming pool, Kids zone, BBQ facilities."
+    },
+    "budget_breakdown": [
+      {
+        "category": "Transport",
+        "item": "Fuel / Bus / Uber",
+        "cost_bdt": 1000,
+        "notes": "Depends on mode (Car recommended for resorts)"
+      },
+      {
+        "category": "Accommodation",
+        "item": "Resort Stay (1 Night)",
+        "cost_bdt": 3500,
+        "notes": "Per person share (Standard Cottage/Room range 6k-10k per couple)"
+      },
+      {
+        "category": "Food",
+        "item": "Resort Meals",
+        "cost_bdt": 1500,
+        "notes": "Lunch, Dinner, Breakfast (Often buffet)"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "theme": "Forest & Pool",
+        "activities": [
+          {
+            "time": "10:00 AM",
+            "title": "Bhawal National Park",
+            "description": "Stop at the National Park for a walk among the Sal trees and breathe fresh air."
+          },
+          {
+            "time": "01:00 PM",
+            "title": "Resort Check-in",
+            "description": "Check into Chuti/Nokkhottrobari/Sarah Resort. Welcome drinks and freshen up."
+          },
+          {
+            "time": "03:00 PM",
+            "title": "Pool Time",
+            "description": "Relax at the swimming pool or enjoy boating (if available)."
+          },
+          {
+            "time": "08:00 PM",
+            "title": "BBQ Dinner",
+            "description": "Enjoy a BBQ dinner under the open sky."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "theme": "Morning Zen",
+        "activities": [
+          {
+            "time": "08:00 AM",
+            "title": "Village Walk",
+            "description": "Morning walk around the resort's eco-park or nearby village area."
+          },
+          {
+            "time": "11:00 AM",
+            "title": "Check-out",
+            "description": "Check out from the resort and start return journey to Dhaka."
+          }
+        ]
+      }
+    ]
+  }
+]
+
+
+
+
+[
+  {
+    "trip_id": "dest_bd_north_archaeology_001",
+    "title": "Ancient Capitals: Mahasthangarh & Paharpur",
+    "destination_type": "Archaeology & Heritage",
+    "region": "Bogra & Naogaon",
+    "duration": "2 Days, 1 Night",
+    "estimated_budget_bdt": 4000,
+    "difficulty_level": "Easy",
+    "best_time_to_visit": "Winter (October to March)",
+    "overview": "A journey to the oldest archaeological site in Bangladesh (Mahasthangarh - 3rd Century BC) and the majestic UNESCO World Heritage Site Somapura Mahavihara in Paharpur.",
+    "logistics": {
+      "transport_mode": "Bus (Dhaka-Bogra) / Train (Lalmonirhat/Rangpur Express)",
+      "local_transport": "CNG/Auto Rickshaw is best for Mahasthangarh. Bus/Microbus needed for Paharpur.",
+      "accommodation": "Hotels in Bogra City (Safe and standard)",
+      "food_specialty": "Bogra's Famous Curd (Doi) & Kotkoti"
+    },
+    "budget_breakdown": [
+      {
+        "category": "Transport",
+        "item": "Dhaka-Bogra (AC/Non-AC Bus Return)",
+        "cost_bdt": 1200,
+        "notes": "SR Travels/Nabil/Hanif"
+      },
+      {
+        "category": "Local Transport",
+        "item": "Bogra-Mahasthan-Paharpur Commute",
+        "cost_bdt": 1000,
+        "notes": "Reserve CNG/Auto for the day"
+      },
+      {
+        "category": "Accommodation",
+        "item": "1 Night in Bogra",
+        "cost_bdt": 1200,
+        "notes": "Standard AC Room (Twin Share)"
+      },
+      {
+        "category": "Food",
+        "item": "Meals & Curd",
+        "cost_bdt": 600,
+        "notes": "Local restaurants"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "theme": "The Lost City (Pundranagar)",
+        "activities": [
+          {
+            "time": "08:00 AM",
+            "title": "Arrival in Bogra",
+            "description": "Reach Bogra Satmatha. Breakfast and Hotel Check-in."
+          },
+          {
+            "time": "10:00 AM",
+            "title": "Mahasthangarh Citadel",
+            "description": "Visit the Citadel ruins, Govinda Bhita, and the Museum."
+          },
+          {
+            "time": "01:00 PM",
+            "title": "Behula's Bashor Ghor",
+            "description": "Visit Gokul Medh (popularly known as Behula's Nuptial House)."
+          },
+          {
+            "time": "06:00 PM",
+            "title": "Curd Tasting",
+            "description": "Taste the famous 'Sora Doi' of Bogra in the evening."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "theme": "Buddhist Heritage",
+        "activities": [
+          {
+            "time": "07:00 AM",
+            "title": "Journey to Paharpur",
+            "description": "Travel from Bogra to Paharpur, Naogaon (approx 2-3 hours)."
+          },
+          {
+            "time": "10:00 AM",
+            "title": "Somapura Mahavihara",
+            "description": "Explore the massive UNESCO World Heritage Buddhist Vihara and its central temple."
+          },
+          {
+            "time": "04:00 PM",
+            "title": "Return",
+            "description": "Return to Bogra and take the night coach back to Dhaka."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "trip_id": "dest_bd_rajshahi_heritage_002",
+    "title": "Rajshahi: Silk, Temples & The Ganges",
+    "destination_type": "Culture & History",
+    "region": "Rajshahi",
+    "duration": "2 Days, 2 Nights",
+    "estimated_budget_bdt": 5000,
+    "difficulty_level": "Relaxed",
+    "best_time_to_visit": "Winter or Mango Season (Summer)",
+    "overview": "Rajshahi is known for its clean air, silk industry, and rich history. Visit the oldest museum in the country and the magnificent temple complex of Puthia.",
+    "logistics": {
+      "transport_mode": "Train (Silk City/Padma/Bonolota Express) is highly recommended.",
+      "local_transport": "Auto Rickshaw (Easy Bike) within city",
+      "accommodation": "Parjatan Motel or Hotels near Zero Point",
+      "special_note": "Puthia is 30km from the city, requires 4-5 hours to cover properly."
+    },
+    "budget_breakdown": [
+      {
+        "category": "Transport",
+        "item": "Dhaka-Rajshahi Train (Snigdha Return)",
+        "cost_bdt": 1500,
+        "notes": "Booking required 10 days prior"
+      },
+      {
+        "category": "Local Transport",
+        "item": "City Tour & Puthia Trip",
+        "cost_bdt": 1000,
+        "notes": "Auto Reserve"
+      },
+      {
+        "category": "Accommodation",
+        "item": "1 Night Stay",
+        "cost_bdt": 1500,
+        "notes": "Good quality hotel"
+      },
+      {
+        "category": "Food",
+        "item": "Kalai Ruti & Regular Meals",
+        "cost_bdt": 1000,
+        "notes": "Try Kalai Ruti with Duck/Brinjal mash"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "theme": "City of Silk",
+        "activities": [
+          {
+            "time": "11:00 AM",
+            "title": "Varendra Research Museum",
+            "description": "Visit the oldest museum in Bangladesh with rare black stone sculptures."
+          },
+          {
+            "time": "04:00 PM",
+            "title": "Padma River Bank",
+            "description": "Boat ride on the Padma river at T-Badh. Enjoy the sunset."
+          },
+          {
+            "time": "07:00 PM",
+            "title": "Silk Shopping",
+            "description": "Visit SOPURA Silk showroom."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "theme": "Temple Town Puthia",
+        "activities": [
+          {
+            "time": "09:00 AM",
+            "title": "Puthia Rajbari Complex",
+            "description": "Drive to Puthia. Visit the Shiva Temple, Govinda Temple, and the Palaces."
+          },
+          {
+            "time": "02:00 PM",
+            "title": "University Tour",
+            "description": "Visit the green campus of Rajshahi University (Paris Road)."
+          },
+          {
+            "time": "05:00 PM",
+            "title": "Departure",
+            "description": "Board the return train to Dhaka."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "trip_id": "dest_bd_dinajpur_terracotta_003",
+    "title": "Dinajpur: Terracotta & Ramsagar",
+    "destination_type": "Architecture & Nature",
+    "region": "Dinajpur",
+    "duration": "2 Days, 3 Nights (Travel included)",
+    "estimated_budget_bdt": 4500,
+    "difficulty_level": "Easy",
+    "best_time_to_visit": "Winter (Temperature drops significantly)",
+    "overview": "Home to the most intricate terracotta Hindu temple in Bangladesh (Kantajew) and the largest man-made pond (Ramsagar).",
+    "logistics": {
+      "transport_mode": "Train (Ekota/Drutojan/Panchagarh Express) or Bus (Nabil/Hanif)",
+      "local_transport": "Auto Rickshaw or Van",
+      "accommodation": "Parjatan Motel or Hotels in Dinajpur Town",
+      "food_specialty": "Lichu (in season) and Fine Rice (Kataribhog)"
+    },
+    "budget_breakdown": [
+      {
+        "category": "Transport",
+        "item": "Dhaka-Dinajpur (AC Bus/Train Return)",
+        "cost_bdt": 1800,
+        "notes": "Long journey (8-10 hours)"
+      },
+      {
+        "category": "Local Transport",
+        "item": "Transport to Kantajew & Ramsagar",
+        "cost_bdt": 800,
+        "notes": "Reserve Auto"
+      },
+      {
+        "category": "Accommodation",
+        "item": "1 Night Stay",
+        "cost_bdt": 1000,
+        "notes": "Standard Room"
+      },
+      {
+        "category": "Food",
+        "item": "Meals",
+        "cost_bdt": 900,
+        "notes": "Local cuisine"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "theme": "Terracotta Masterpiece",
+        "activities": [
+          {
+            "time": "08:00 AM",
+            "title": "Arrival",
+            "description": "Reach Dinajpur town and freshen up."
+          },
+          {
+            "time": "10:00 AM",
+            "title": "Kantajew Temple",
+            "description": "Visit the 18th-century Kantajew Temple, famous for endless terracotta panels."
+          },
+          {
+            "time": "12:00 PM",
+            "title": "Nayabad Mosque",
+            "description": "Visit the nearby historic Nayabad Mosque."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "theme": "Lakes & Palaces",
+        "activities": [
+          {
+            "time": "09:00 AM",
+            "title": "Ramsagar National Park",
+            "description": "Visit Ramsagar Dighi. You can walk around the lake or take a boat."
+          },
+          {
+            "time": "01:00 PM",
+            "title": "Dinajpur Rajbari",
+            "description": "Quick visit to the ruins of Dinajpur Palace."
+          },
+          {
+            "time": "08:00 PM",
+            "title": "Return Journey",
+            "description": "Night coach or Train back to Dhaka."
+          }
+        ]
+      }
+    ]
+  }
+] 
+
+
+
+
+
+[
+  {
+    "trip_id": "dest_bd_sundarbans_cruise_002",
+    "title": "Sundarbans: The Amazon of Bengal",
+    "destination_type": "Wildlife & Luxury Cruise",
+    "region": "Khulna & Bagerhat",
+    "duration": "3 Days, 2 Nights",
+    "estimated_budget_bdt": 13500,
+    "difficulty_level": "Easy (Relaxed)",
+    "best_time_to_visit": "October to March (Winter is best for calm rivers and animal spotting)",
+    "tags": ["UNESCO World Heritage", "Royal Bengal Tiger", "Mangrove", "River Cruise", "Photography"],
+    "overview": "An immersive journey into the world's largest mangrove forest. Living on a tourist vessel for 3 days, cruising through narrow creeks like 'Andharmanik', spotting wild boars, spotted deer, and if lucky, the majestic Royal Bengal Tiger swimming across the river.",
+    "cultural_insight": "The forest is protected by the legend of 'Bonbibi' (Goddess of the Forest). Both Hindu and Muslim honey collectors (Mouals) pray to her before entering the forest.",
+    "logistics": {
+      "start_point": "Khulna Jail Ghat or Mongla Port",
+      "transport_mode": "Dhaka-Khulna (Bus/Train) -> Tourist Ship",
+      "accommodation": "Ship Cabin (AC/Non-AC available)",
+      "network_coverage": "Zero network inside deep forest (Teletalk works sporadically at Kotka).",
+      "permit_requirement": "Strictly required (Managed by tour operators)."
+    },
+    "packing_list": [
+      "Binoculars (Must for bird/tiger watching)",
+      "Neutral colored clothes (Green/Brown) to blend in",
+      "Sneakers/Converse (For walking on muddy trails)",
+      "Sunscreen & Hat",
+      "Power bank (Ship electricity might be limited)"
+    ],
+    "local_delicacies": [
+      "Fresh Shrimp/Prawn Curry",
+      "Coral Fish Fry",
+      "Local Honey (Sundarban Honey)"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Entering the Wild",
+        "details": "Board the ship early morning. Cruise towards Harbaria Eco Tourism center. Walk on the wooden trail to see fresh pugmarks. Anchor at night near a forest station."
+      },
+      {
+        "day": 2,
+        "title": "Deep Jungle & Beach",
+        "details": "Early morning silent boat ride (Dinghy) through narrow canals. This is the best time to see Kingfishers and Otters. Trek to Jamtola Sea Beach (the wildest beach in BD). BBQ dinner on the ship."
+      },
+      {
+        "day": 3,
+        "title": "Crocodiles & Return",
+        "details": "Visit Karamjal Wildlife Centre to see the crocodile breeding project and monkeys. Return journey to Khulna/Mongla by evening."
+      }
+    ],
+    "safety_alert": "Never get off the wooden trail or the ship without a forest guard. The water contains salt-water crocodiles."
+  },
+  {
+    "trip_id": "dest_bd_barishal_backwater_002",
+    "title": "Barishal Backwaters: Floating Guava Market",
+    "destination_type": "Cultural & Riverine",
+    "region": "Jhalokathi & Barishal",
+    "duration": "2 Days, 3 Nights (Overnight Launch)",
+    "estimated_budget_bdt": 5000,
+    "difficulty_level": "Easy",
+    "best_time_to_visit": "July to August (Peak Guava Season)",
+    "tags": ["Floating Market", "River Life", "Guava Gardens", "Village Tour"],
+    "overview": "Experience the lifestyle of riverine Bangladesh. Hundreds of boats laden with Guavas congregate at Vimruli canal daily. It feels like a floating city. Combine this with the massive 'Launch' journey from Dhaka for a classic experience.",
+    "cultural_insight": "The life here revolves around water. Locals use boats for everything - from going to school to selling groceries.",
+    "logistics": {
+      "start_point": "Sadarghat Launch Terminal, Dhaka",
+      "transport_mode": "Giant Launch (Overnight) -> Trawler/Boat",
+      "accommodation": "Launch Cabin (VIP/Family) & Hotel in Barishal Town",
+      "best_transport_tip": "Book the launch cabin 3-5 days in advance for weekends."
+    },
+    "packing_list": [
+      "Umbrella/Raincoat (It rains heavily in monsoon)",
+      "Wide-angle lens camera (For market shots)",
+      "Grip sandals (Boat floors can be slippery)"
+    ],
+    "local_delicacies": [
+      "Fresh Guava (Direct from garden)",
+      "Barishal's Shondesh (Gutia)",
+      "River Fish (Hilsha)"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "The Great Launch Journey",
+        "details": "Board a launch (e.g., Sundarban/Parabat) from Sadarghat at 8 PM. Enjoy the night on the river deck."
+      },
+      {
+        "day": 2,
+        "title": "Vimruli & Atghar",
+        "details": "Reach Barishal/Hularhat early morning. Hire a trawler/speedboat immediately to reach Vimruli Floating Market by 8-9 AM (Market ends by 11 AM). Visit Atghar Kuriana gardens. Return to town, visit Gutia Mosque and Durga Sagar Dighi."
+      }
+    ]
+  },
+  {
+    "trip_id": "dest_bd_sitakunda_trails_003",
+    "title": "Sitakunda: The Hiking Capital",
+    "destination_type": "Adventure & Trekking",
+    "region": "Chattogram (Mirsharai/Sitakunda)",
+    "duration": "1 Day (Intense) or 2 Days (Relaxed)",
+    "estimated_budget_bdt": 3000,
+    "difficulty_level": "High (Strenuous Hiking)",
+    "best_time_to_visit": "July-September (Full Waterfall) or Nov-Feb (Cool Hiking)",
+    "tags": ["Hiking", "Waterfalls", "Sea Beach", "Hindu Pilgrimage"],
+    "overview": "A narrow strip of land with hills on one side and the sea on the other. Famous for the 9-step Khoiyachora Waterfall and the sacred Chandranath Temple atop the hill.",
+    "cultural_insight": "Chandranath Hill is one of the Shakti Peethas. During Shiva Chaturdashi (Feb/March), millions of pilgrims climb the hill.",
+    "logistics": {
+      "start_point": "Dhaka (Bus Stand) or Chittagong City",
+      "transport_mode": "Bus (Dhaka-Ctg Highway) dropping at Sitakunda Bazar",
+      "local_transport": "CNG is the main mode to reach trailheads",
+      "accommodation": "Basic hotels in Sitakunda Bazar or good hotels in Chittagong City (30km away)"
+    },
+    "packing_list": [
+      "Trekking Sandals/Boots (Must have good grip)",
+      "Anklets/Salt (For Leeches in monsoon)",
+      "First Aid Kit (Bandages/Savlon)",
+      "Water Bottle & Glucose",
+      "Change of clothes (You will get wet)"
+    ],
+    "local_delicacies": [
+      "Mezbani Beef (In Chittagong City)",
+      "Local Hotel Bhorta-Bhat"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Khoiyachora & Guliakhali",
+        "details": "Drop at Borotakia Bazar. Take CNG to Khoiyachora trail. Trek 45 mins to reach the first step. Climb up to the upper steps if experienced. In the afternoon, visit Guliakhali Sea Beach to see the green grass carpet meeting the sea."
+      },
+      {
+        "day": 2,
+        "title": "Chandranath & Mohamaya",
+        "details": "Start hiking Chandranath Hill early morning (1.5 hours climb). Enjoy the panoramic view. Later, go to Mohamaya Lake for kayaking."
+      }
+    ],
+    "safety_alert": "Flash floods can occur in waterfalls during heavy rain. Do not climb upper steps of falls without experience. Leeches are common."
+  },
+  {
+    "trip_id": "dest_bd_birishiri_blue_004",
+    "title": "Birishiri: The Turquoise Landscape",
+    "destination_type": "Off-road & Scenic",
+    "region": "Netrokona (Durgapur)",
+    "duration": "2 Days, 1 Night",
+    "estimated_budget_bdt": 4000,
+    "difficulty_level": "Moderate (Due to road conditions)",
+    "best_time_to_visit": "Winter (Dry roads) or Autumn",
+    "tags": ["Ceramic Hills", "Blue Lake", "Garo Culture", "River"],
+    "overview": "A unique landscape where hills are made of ceramic soil (China Maati). The residues form a lake with stunning turquoise blue water. The Shomeshwari river separates Bangladesh from the Indian Meghalaya hills.",
+    "cultural_insight": "This region is home to the Garo and Hajong ethnic communities. You can visit the Tribal Cultural Academy.",
+    "logistics": {
+      "start_point": "Mohakhali Bus Stand, Dhaka",
+      "transport_mode": "Bus to Durgapur (Direct but bumpy)",
+      "local_transport": "Motorbike is the ONLY viable option for sightseeing",
+      "accommodation": "YMCA/YWCA Guest House (Clean & Safe) or Local Hotels"
+    },
+    "packing_list": [
+      "Face Mask/Scarf (Very dusty roads)",
+      "Sunglasses",
+      "Personal Towel/Toiletries (Guest houses are basic)"
+    ],
+    "local_delicacies": [
+      "Balu Sai (Local Sweet)",
+      "Garo traditional food (if pre-ordered at Guesthouse)"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Pink Hills & Blue Water",
+        "details": "Arrive at Durgapur. Cross the Shomeshwari river by ferry/boat. Hire a bike to visit the China Maati Pahar (Ceramic Hills) and the Blue Lake. Watch the sunset by the river."
+      },
+      {
+        "day": 2,
+        "title": "Border & Culture",
+        "details": "Visit the Bijoypur Border Post (Zero Point). Visit Ranikhong Church located on a hilltop. Explore the Tribal Cultural Academy before taking the night bus back."
+      }
+    ]
+  },
+  {
+    "trip_id": "dest_bd_nijhum_island_005",
+    "title": "Nijhum Dwip: Island of Deer",
+    "destination_type": "Island & Wildlife",
+    "region": "Noakhali (Hatiya Upazila)",
+    "duration": "3 Days, 2 Nights",
+    "estimated_budget_bdt": 6000,
+    "difficulty_level": "High (Complex transit)",
+    "best_time_to_visit": "November to February (Best for camping & deer)",
+    "tags": ["Deer", "Camping", "Mangrove", "Secluded Beach"],
+    "overview": "Located at the mouth of the Meghna river entering the Bay of Bengal. It is a cluster of islands declared a National Park. Thousands of spotted deer graze here openly like cattle.",
+    "cultural_insight": "The island has no electricity grid (only solar). Life here is very primitive and peaceful.",
+    "logistics": {
+      "start_point": "Sadarghat, Dhaka",
+      "transport_mode": "Launch to Tamruddi (Hatiya) -> Bike to Mokhtaria -> Boat to Nijhum Dwip -> Bike to Hotel",
+      "accommodation": "Nijhum Resort (Best option) or Hotel Sheraton (Basic)",
+      "transit_note": "The journey is an adventure itself. Not recommended for elderly people."
+    },
+    "packing_list": [
+      "Torch light/Headlamp (Must, pitch dark at night)",
+      "Mosquito Repellent (Odomos)",
+      "Winter clothes (It gets very cold & windy)",
+      "Power bank (20000mAh recommended)"
+    ],
+    "local_delicacies": [
+      "Chewa Fish Fry",
+      "Buffalo Curd (Mohish er Doi)",
+      "Duck Curry (Hash Bhuna) - Highly Recommended"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "The River Crossing",
+        "details": "Board the Hatia-bound launch (Tasrif/Farhan) from Dhaka in the evening."
+      },
+      {
+        "day": 2,
+        "title": "Landing & Deer Spotting",
+        "details": "Reach Tamruddi Ghat in the morning. Take a bike to cross the island, then a boat to reach Nijhum Dwip. Check-in. In the afternoon, hire a boat to 'Choudhury Khal' to watch deer coming to drink water during sunset."
+      },
+      {
+        "day": 3,
+        "title": "Namar Bazar & Return",
+        "details": "Visit Namar Bazar Sea Beach (Virgin beach). Walk through the mangrove forest. Start return journey to catch the evening launch from Tamruddi."
+      }
+    ],
+    "safety_alert": "Be careful of tides while walking on the beach. Quicksand exists in some areas."
+  }
+]
+
+
+
+
+[
+  {
+    "trip_id": "dest_bd_old_dhaka_heritage_001",
+    "title": "Old Dhaka: Mughals & Gastronomy",
+    "destination_type": "City Tour & Food",
+    "region": "Dhaka South",
+    "duration": "1 Day (Day Trip)",
+    "estimated_budget_bdt": 1500,
+    "difficulty_level": "Easy (Walking involved)",
+    "best_time_to_visit": "Winter (Round the year possible, but summer is hot)",
+    "tags": ["History", "Mughal Architecture", "Biryani", "Photography", "Chaos"],
+    "overview": "A chaotic yet charming journey through 400 years of history. Explore the unfinished Lalbagh Fort, the Pink Palace (Ahsan Manzil), and taste the legendary Bakarkhani and Biryani of Old Dhaka.",
+    "logistics": {
+      "start_point": "Lalbagh Fort Gate",
+      "transport_mode": "Rickshaw & Walking (Cars can't enter narrow lanes)",
+      "best_transport_tip": "Use Metro Rail to reach 'Dhaka University' or 'Secretariat' station, then take a rickshaw.",
+      "safety_alert": "Pickpockets are common in crowded areas. Dress modestly."
+    },
+    "local_delicacies": [
+      "Haji Biryani / Nanna Biryani",
+      "Bakarkhani (Dry sweet bread)",
+      "Beauty Lassi (Ray Shaheb Bazar)"
+    ],
+    "itinerary": [
+      {
+        "time": "09:00 AM",
+        "activity": "Lalbagh Fort",
+        "details": "Visit the 17th-century Mughal fort complex and Pari Bibi's tomb."
+      },
+      {
+        "time": "11:30 AM",
+        "activity": "Ahsan Manzil",
+        "details": "Rickshaw ride to Sadarghat to see the Pink Palace (Nawab's residence)."
+      },
+      {
+        "time": "01:30 PM",
+        "activity": "Lunch",
+        "details": "Traditional lunch at Al-Razzaque or Haji Biryani."
+      },
+      {
+        "time": "03:00 PM",
+        "activity": "Tara Masjid & Armenian Church",
+        "details": "Visit the Star Mosque (Mosaic decoration) and the historic Armenian Church."
+      }
+    ]
+  },
+  {
+    "trip_id": "dest_bd_tangail_mohera_002",
+    "title": "Tangail: Zamindars & Weavers",
+    "destination_type": "Heritage & Day Out",
+    "region": "Tangail",
+    "duration": "1 Day (Day Trip)",
+    "estimated_budget_bdt": 2000,
+    "difficulty_level": "Easy",
+    "best_time_to_visit": "Round the year",
+    "tags": ["Palace", "Photography", "Saree", "Picnic"],
+    "overview": "Visit Mohera Zamindar Bari, often called the most beautiful police academy in the world (it was converted). Also famous for Tangail Saree weaving villages and the historic Atia Mosque.",
+    "logistics": {
+      "transport_mode": "Bus (Dhaka-Tangail) or Train (Jayantika/Silk City)",
+      "local_transport": "CNG from Tangail New Bus Stand",
+      "accommodation": "Usually not needed, but Elenga Resort is nearby.",
+      "ticket_info": "Entry ticket required for Mohera Zamindar Bari (100 BDT)."
+    },
+    "local_delicacies": [
+      "Porabarir Chomchom (Famous Sweet)",
+      "Pineapple (Madhupur is nearby)"
+    ],
+    "itinerary": [
+      {
+        "time": "08:00 AM",
+        "activity": "Start Journey",
+        "details": "Bus from Mohakhali to Tangail (Natiapara Stand)."
+      },
+      {
+        "time": "11:00 AM",
+        "activity": "Mohera Zamindar Bari",
+        "details": "Explore the majestic white palaces, gardens, and mini zoo."
+      },
+      {
+        "time": "02:00 PM",
+        "activity": "Atia Mosque",
+        "details": "Visit the 400-year-old terracotta mosque (printed on 10 Taka note)."
+      },
+      {
+        "time": "04:00 PM",
+        "activity": "Sweet Shopping",
+        "details": "Buy Chamcham from Porabari before returning."
+      }
+    ]
+  },
+  {
+    "trip_id": "dest_bd_alikadam_trek_003",
+    "title": "Alikadam: Above the Clouds",
+    "destination_type": "Hardcore Trekking",
+    "region": "Bandarban (Alikadam Upazila)",
+    "duration": "2 Days, 3 Nights",
+    "estimated_budget_bdt": 5000,
+    "difficulty_level": "High (Steep climbing)",
+    "best_time_to_visit": "Winter (Camping) or Monsoon (Waterfalls)",
+    "tags": ["Camping", "Clouds", "Waterfall", "Caves"],
+    "overview": "Home to Marayan Tong (a peak 1640ft high where people camp above clouds) and Damtua Waterfall (one of the widest waterfalls). Also famous for Alikadam Cave.",
+    "logistics": {
+      "transport_mode": "Dhaka-Cox's Bus (Drop at Chakaria) -> Bus/Jeep to Alikadam",
+      "local_transport": "Chander Gari (Jeep)",
+      "accommodation": "Camping (Tents) on hill top or Basic Hotel in Alikadam Bazar",
+      "permit": "Army permission required from Alikadam Cantonment."
+    },
+    "packing_list": [
+      "Tent & Sleeping Bag",
+      "Dry Food & Water (No water source on peak)",
+      "Trekking Poles"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Marayan Tong Camping",
+        "details": "Reach Alikadam. Trek 2-3 hours steeply to reach Marayan Tong peak. Set up camp. Enjoy sunset and night sky."
+      },
+      {
+        "day": 2,
+        "title": "Damtua Waterfall",
+        "details": "Descend early morning. Take a bike/jeep to 17km point. Trek 1 hour to reach Damtua Waterfall. Return to Alikadam and head back to Dhaka."
+      }
+    ]
+  },
+  {
+    "trip_id": "dest_bd_mawa_drive_004",
+    "title": "Padma Bridge & Mawa: The Long Drive",
+    "destination_type": "Leisure & Gastronomy",
+    "region": "Munshiganj / Faridpur",
+    "duration": "Half Day / 1 Day",
+    "estimated_budget_bdt": 1500,
+    "difficulty_level": "Relaxing",
+    "best_time_to_visit": "Monsoon (For River view) or Winter",
+    "tags": ["Long Drive", "Ilish Fish", "Bridge", "Expressway"],
+    "overview": "A modern leisure trend. Driving through the Father of the Nation Bangabandhu Sheikh Mujibur Rahman Highway (Expressway), crossing the Padma Bridge, and eating fresh Hilsa fry at Mawa Ghat.",
+    "logistics": {
+      "transport_mode": "Personal Car / Bike / Bus (Ilish Paribahan)",
+      "food_specialty": "Hilsa Fry with Eggplant and hot Rice",
+      "route": "Dhaka -> Mawa Ghat -> Padma Bridge -> Bhanga Interchange -> Return"
+    },
+    "itinerary": [
+      {
+        "activity": "The Drive",
+        "details": "Drive from Jatrabari via the Expressway. Experience the scenic smooth road."
+      },
+      {
+        "activity": "The Bridge",
+        "details": "Cross the 6.15km Padma Bridge. Stop at Bhanga Interchange (an architectural marvel) for photos."
+      },
+      {
+        "activity": "The Feast",
+        "details": "Drive back to Mawa Ghat or Project Hilsa restaurant. Enjoy a hot Hilsa fish lunch."
+      }
+    ]
+  }
+]
+
+
+
+
+
+
+
+
+[
+  {
+    "trip_id": "dest_bd_panchagarh_himalaya_001",
+    "title": "Panchagarh: View of Kanchenjunga",
+    "destination_type": "Seasonal & Landscape",
+    "region": "North Bengal (Tetulia)",
+    "duration": "2 Days, 3 Nights (Including Travel)",
+    "estimated_budget_bdt": 5000,
+    "difficulty_level": "Easy",
+    "best_time_to_visit": "October to November (Only time Kanchenjunga is visible)",
+    "tags": ["Himalayas", "Tea Garden", "Border", "Winter"],
+    "overview": "The northernmost tip of Bangladesh. Famous for the mesmerizing view of the Kanchenjunga peak of the Himalayas (visible only in clear autumn skies), plain land tea gardens, and the Banglabandha Zero Point.",
+    "logistics": {
+      "transport_mode": "Bus (Dhaka-Panchagarh) or Train (Panchagarh Express)",
+      "local_transport": "Van / Auto Rickshaw",
+      "accommodation": "Dak Bungalow (Best view) or Local Hotels",
+      "booking_tip": "Dak Bungalow booking requires permission from Zila Parishad well in advance."
+    },
+    "itinerary": [
+      {
+        "day": 1,
+        "activity": "The Himalayan View",
+        "details": "Wake up at dawn. View the Kanchenjunga reflection from the Mahananda River bank near Dak Bungalow. Visit the plain land tea gardens."
+      },
+      {
+        "day": 2,
+        "activity": "Zero Point",
+        "details": "Visit Banglabandha Zero Point (India-Bangladesh-Nepal border area). Visit Bhitorgarh Fort ruins."
+      }
+    ]
+  },
+  {
+    "trip_id": "dest_bd_manikganj_heritage_002",
+    "title": "Manikganj: Palaces & River Banks",
+    "destination_type": "Heritage & Day Out",
+    "region": "Manikganj (Near Dhaka)",
+    "duration": "1 Day (Day Trip)",
+    "estimated_budget_bdt": 1200,
+    "difficulty_level": "Easy",
+    "best_time_to_visit": "Round the year",
+    "tags": ["Palace", "River", "Photography", "Mini Cox's Bazar"],
+    "overview": "A perfect quick escape from Dhaka. Visit the grand Baliati Zamindar Bari (a massive complex of 7 palaces) and watch the sunset at Moinot Ghat, popularly known as 'Mini Cox's Bazar' on the Padma river.",
+    "logistics": {
+      "transport_mode": "Bus (Gabtoli to Saturia/Manikganj)",
+      "local_transport": "CNG / Auto",
+      "food_specialty": "Hajari Gur (Molasses) - in winter"
+    },
+    "itinerary": [
+      {
+        "time": "10:00 AM",
+        "activity": "Baliati Palace",
+        "details": "Explore the Greek-Roman style pillars and the massive pond of Baliati Zamindar Bari."
+      },
+      {
+        "time": "01:00 PM",
+        "activity": "Lunch",
+        "details": "Lunch at Saturia or Manikganj town."
+      },
+      {
+        "time": "04:00 PM",
+        "activity": "Moinot Ghat",
+        "details": "Relax at the river bank, take a boat ride on the Padma river during sunset."
+      }
+    ]
+  },
+  {
+    "trip_id": "dest_bd_kutubdia_island_003",
+    "title": "Kutubdia: Island of Windmills",
+    "destination_type": "Island & Offbeat",
+    "region": "Cox's Bazar District",
+    "duration": "2 Days, 1 Night",
+    "estimated_budget_bdt": 4000,
+    "difficulty_level": "Moderate (Sea crossing)",
+    "best_time_to_visit": "Winter",
+    "tags": ["Lighthouse", "Windmill", "Salt Field", "Secluded"],
+    "overview": "An island famous for having the historic lighthouse (battered by sea) and the largest wind power plant in Bangladesh. It offers a rustic vibe, salt cultivation fields, and a quiet beach.",
+    "logistics": {
+      "transport_mode": "Bus to Chakaria -> Leguna to Magnama -> Speedboat to Kutubdia",
+      "accommodation": "Hotel Samudra Bilash / Rest House",
+      "safety": "Crossing the channel can be rough in monsoon."
+    },
+    "itinerary": [
+      {
+        "day": 1,
+        "activity": "Arrival & Sunset",
+        "details": "Reach Kutubdia via Magnama Ghat. Visit the beach and the Wind Power Plant during sunset."
+      },
+      {
+        "day": 2,
+        "activity": "Lighthouse & Salt",
+        "details": "Visit the new and old Lighthouse spots. See how salt is produced in the fields (in winter). Return."
+      }
+    ]
+  },
+  {
+    "trip_id": "dest_bd_madhabkunda_waterfall_004",
+    "title": "Madhabkunda: The Giant Fall",
+    "destination_type": "Nature & Waterfall",
+    "region": "Moulvibazar (Barlekha)",
+    "duration": "1 Day (or combined with Sylhet)",
+    "estimated_budget_bdt": 2500,
+    "difficulty_level": "Easy (Stairs available)",
+    "best_time_to_visit": "Monsoon (Full flow) or Winter",
+    "tags": ["Waterfall", "Tea Garden", "Picnic"],
+    "overview": "One of the highest (approx 200ft) and most famous waterfalls in Bangladesh. Located amidst tea gardens and hills. It has well-made stairs and facilities for tourists.",
+    "logistics": {
+      "transport_mode": "Train to Kulaura/Sylhet -> CNG to Madhabkunda",
+      "local_transport": "CNG Reserve",
+      "accommodation": "Zila Parishad Bungalow or Hotels in Moulvibazar"
+    },
+    "itinerary": [
+      {
+        "day": 1,
+        "activity": "The Waterfall",
+        "details": "Reach Madhabkunda Eco Park. Walk 15 mins to the main fall. Bathing is restricted in the deep pool but allowed in the stream. Visit nearby tea gardens."
+      }
+    ]
+  }
+]
+
+
+
+[
+  {
+    "trip_id": "dest_bd_luxury_palace_001",
+    "title": "The Palace: Ultra-Luxury Escape",
+    "destination_type": "Luxury Staycation",
+    "region": "Bahubal, Habiganj",
+    "duration": "2 Days, 1 Night",
+    "estimated_budget_bdt": 25000,
+    "difficulty_level": "Relaxing",
+    "best_time_to_visit": "Round the year (Rain/Winter preferred)",
+    "tags": ["5 Star", "Heliport", "Infinity Pool", "Honeymoon", "High Budget"],
+    "overview": "The largest resort in Bangladesh (150 acres). Known for its exclusivity, villas on hilltops, golf carts for transport, and world-class cineplex/gaming zones. The ultimate destination for those who want to spend money for comfort.",
+    "logistics": {
+      "transport_mode": "Private Car / Helicopter / AC Bus to Olipur",
+      "accommodation": "The Palace Luxury Resort (Villas/Tower Rooms)",
+      "booking_requirement": "Must book weeks in advance.",
+      "facilities": "Helipad, 4 Restaurants, Swimming Pools, Trekking trail inside resort."
+    },
+    "budget_breakdown": [
+      {
+        "category": "Accommodation",
+        "item": "Villa/Room Stay",
+        "cost_bdt": 18000,
+        "notes": "Starting price per night (Includes Breakfast & Dinner usually)"
+      },
+      {
+        "category": "Transport",
+        "item": "Private Car (Dhaka-Habiganj)",
+        "cost_bdt": 5000,
+        "notes": "Fuel & Driver"
+      },
+      {
+        "category": "Helicopter (Optional)",
+        "item": "Dhaka-Resort Drop",
+        "cost_bdt": 25000,
+        "notes": "Per trip (Approx cost)"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "activity": "Royal Welcome",
+        "details": "Check-in. Welcome drinks. Travel to villa by buggy. Swim in the infinity pool overlooking tea gardens."
+      },
+      {
+        "day": 2,
+        "activity": "Leisure & Return",
+        "details": "Morning trek inside the resort property. Movie at the private theatre. Buffet Lunch and checkout."
+      }
+    ]
+  },
+  {
+    "trip_id": "dest_bd_satla_shapla_002",
+    "title": "Satla: The Red Water Lily Sea",
+    "destination_type": "Seasonal & Photography",
+    "region": "Barishal (Uzirpur)",
+    "duration": "1 Day (Day Trip from Barishal)",
+    "estimated_budget_bdt": 1500,
+    "difficulty_level": "Easy",
+    "best_time_to_visit": "August to October (Strictly 6 AM to 9 AM)",
+    "tags": ["Viral", "Flowers", "Canoe Ride", "Photography"],
+    "overview": "Imagine a vast wetland completely covered in blooming red water lilies (Shapla) as far as the eye can see. It looks like a red carpet on water. A photographer's paradise.",
+    "logistics": {
+      "transport_mode": "Dhaka-Barishal Launch -> Local Transport to Satla",
+      "local_transport": "Mahindra/Auto from Barishal Nathullabad",
+      "timing_alert": "Must reach by 7 AM. Flowers close up as the sun gets hot."
+    },
+    "itinerary": [
+      {
+        "time": "05:00 AM",
+        "activity": "Journey to Satla",
+        "details": "Start from Barishal town. 1.5-hour journey to Satla bill."
+      },
+      {
+        "time": "07:00 AM",
+        "activity": "Canoe Ride",
+        "details": "Hire a small dinghy boat. Float among the millions of red lilies. Take drone shots if possible."
+      },
+      {
+        "time": "10:00 AM",
+        "activity": "Breakfast",
+        "details": "Local breakfast at the village market and return."
+      }
+    ]
+  },
+  {
+    "trip_id": "dest_bd_amiakhum_trek_003",
+    "title": "Amiakhum: The Hardest Trail",
+    "destination_type": "Extreme Trekking",
+    "region": "Bandarban (Thanchi)",
+    "duration": "4 Days, 3 Nights",
+    "estimated_budget_bdt": 8000,
+    "difficulty_level": "Very High (Physical fitness mandatory)",
+    "best_time_to_visit": "Winter (Safer) or Post-Monsoon",
+    "tags": ["Waterfall", "Rocky Trail", "Bamboo Raft", "Isolation"],
+    "overview": "Often called the most beautiful waterfall in Bangladesh, but also the hardest to reach. It involves steep climbing (Debota Pahar), walking on slippery rocks, and bamboo rafting.",
+    "logistics": {
+      "route": "Thanchi -> Padmakhum -> Thuisa Para -> Amiakhum",
+      "transport": "Boat + Trekking",
+      "guide": "Mandatory specialized guide",
+      "accommodation": "Tribal home stay (Very basic, no electricity)"
+    },
+    "packing_list": [
+      "Good Trekking Boots (Must)",
+      "Polythene (To wrap bags for river crossing)",
+      "Painkillers & First Aid"
+    ],
+    "itinerary": [
+      {
+        "day": "1-2",
+        "activity": "The Approach",
+        "details": "Boat ride from Thanchi. Trek starts from Remakri/Padmakhum. Stay at Thuisa Para."
+      },
+      {
+        "day": "3",
+        "activity": "The Fall",
+        "details": "Descend the deadly 'Debota Pahar' (God's Hill) at 80-degree angle. Reach Amiakhum. Bath in Velakhum pool."
+      },
+      {
+        "day": "4",
+        "activity": "Return",
+        "details": "Trek back via Nakkata Jhiripath. Return to Thanchi."
+      }
+    ]
+  },
+  {
+    "trip_id": "dest_bd_chandpur_ilish_004",
+    "title": "Chandpur: River & Gastronomy",
+    "destination_type": "Food Tour",
+    "region": "Chandpur (Boro Station)",
+    "duration": "1 Day (Day Trip)",
+    "estimated_budget_bdt": 1000,
+    "difficulty_level": "Easy",
+    "best_time_to_visit": "Monsoon/Winter",
+    "tags": ["Ilish Fish", "River Confluence", "Launch Ride"],
+    "overview": "A popular day trip from Dhaka. Cruising to the confluence of 3 rivers (Padma, Meghna, Dakatia) at Mohona and eating the freshest Hilsa (Ilish) fish.",
+    "logistics": {
+      "transport_mode": "Launch from Sadarghat (Most convenient)",
+      "food_spot": "Hotels near Boro Station Molehead",
+      "specialty": "One Minute Ice Cream"
+    },
+    "itinerary": [
+      {
+        "time": "08:00 AM",
+        "activity": "Launch Journey",
+        "details": "Take a morning launch (e.g., Sonar Tori/Bogdadia) from Dhaka. 3.5 hours scenic journey."
+      },
+      {
+        "time": "12:00 PM",
+        "activity": "Mohona",
+        "details": "Visit the 'Mohona' (Molehead) where three rivers meet. Great breeze and view."
+      },
+      {
+        "time": "01:30 PM",
+        "activity": "Ilish Feast",
+        "details": "Lunch with Ilish Fry, Ilish Egg, and Vortas."
+      },
+      {
+        "time": "04:00 PM",
+        "activity": "Return",
+        "details": "Buy raw Ilish from the fish ghat (optional) and take the evening launch back."
+      }
+    ]
+  }
+] 
+
+
+
