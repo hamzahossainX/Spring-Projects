@@ -1,0 +1,9 @@
+POST http://localhost:5000/api/generate-plan
+Content-Type: application/json
+
+{
+  "origin": "Chattogram",
+  "destination": "Cox's Bazar",
+  "budget": 10000,
+  "days": 2
+}

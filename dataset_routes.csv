@@ -1,0 +1,15 @@
+Origin,Destination,Transport_Type,Transport_Name,Cost,Duration,Route_Description
+Dhaka,Cox's Bazar,AC Bus,Green Line,2000,10 Hours,Dhaka -> Cumilla -> Chattogram -> Cox's Bazar
+Dhaka,Cox's Bazar,Non-AC Bus,Hanif Enterprise,900,12 Hours,Dhaka -> Cumilla -> Chattogram -> Cox's Bazar
+Dhaka,Cox's Bazar,Flight,US-Bangla Airlines,4500,1 Hour,Dhaka Airport -> Cox's Bazar Airport
+Dhaka,Cox's Bazar,Train,Cox's Bazar Express,1200,8.5 Hours,Dhaka (Kamalapur) -> Cox's Bazar Icon Station
+Chattogram,Cox's Bazar,AC Bus,Saudia Coach,800,4 Hours,Chattogram (Dampara) -> Cox's Bazar
+Chattogram,Cox's Bazar,Non-AC Bus,Marsa Transport,400,5 Hours,Chattogram (Cinema Palace) -> Cox's Bazar
+Chattogram,Cox's Bazar,Train,Paharika Express,600,3.5 Hours,Chattogram Station -> Cox's Bazar
+Rangamati,Cox's Bazar,Bus+Bus,Paharika -> Marsa,700,7 Hours,Rangamati -> Chattogram -> Cox's Bazar (Change Bus)
+Rangamati,Cox's Bazar,Reserve Jeep,Chander Gari,6000,6 Hours,Direct Route via Hill Tracts Road
+Sylhet,Cox's Bazar,AC Bus,Ena Transport,2200,14 Hours,Sylhet -> Brahmanbaria -> Chattogram -> Cox's Bazar
+Sylhet,Cox's Bazar,Flight,Biman Bangladesh,5500,1.5 Hours,Sylhet (Osmani) -> Cox's Bazar (Direct/Via Dhaka)
+Khulna,Cox's Bazar,AC Bus,Saintmartin Paribahan,2500,15 Hours,Khulna -> Padma Bridge -> Chattogram -> Cox's Bazar
+Rajshahi,Cox's Bazar,AC Bus,Desh Travels,2600,16 Hours,Rajshahi -> Natore -> Dhaka -> Cox's Bazar
+Barishal,Cox's Bazar,Bus+Ferry,Sakura -> Local,1500,12 Hours,Barishal -> Bhola -> Laxmipur -> Chattogram -> Cox's Bazar
